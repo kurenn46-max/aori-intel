@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-08T07:29:41.815Z",
+  "checked_at": "2026-12-02T22:28:41.807Z",
   "provider": "search_irrelevant",
-  "search_round": 115,
+  "search_round": 116,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -11,91 +11,91 @@
     "舞鶴",
     "宮津",
     "越前",
+    "敦賀",
+    "越前",
     "高浜",
-    "常神半島",
-    "美浜",
-    "舞鶴"
+    "常神半島"
   ],
   "query_stats": [
     {
-      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 11",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"堅海\" 小浜湾 秋イカ エギング 2026 11",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 11",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"日向\" 美浜 新子 アオリイカ 2026 11",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"敦賀\" 敦賀 アオリイカ 陸っぱり 2026 11",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"小橋\" 舞鶴 アオリイカ 釣果 2026 11",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"栗田\" 宮津 エギング アオリイカ 2026 11",
-      "raw": 9,
-      "relevant": 0,
-      "rejected_no_aori": 9,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"越前\" 越前 アオリイカ 釣れた 2026 11",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"高浜\" 高浜 アオリイカ 朝まずめ 2026",
+      "query": "\"高浜\" 高浜 アオリイカ エギング 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"小川漁港\" 常神半島 アオリイカ 秋イカ 2026",
+      "query": "\"犬熊\" 小浜湾 遊漁船 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"日向\" 美浜 アオリイカ 新子 2026",
+      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
+      "raw": 11,
+      "relevant": 0,
+      "rejected_no_aori": 11,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"菅浜\" 美浜 アオリイカ 陸っぱり 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"白木\" 敦賀 アオリイカ 釣果 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"舞鶴\" 舞鶴 エギング アオリイカ 2026 12",
+      "raw": 8,
+      "relevant": 0,
+      "rejected_no_aori": 8,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"伊根\" 宮津 アオリイカ 釣れた 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"厨\" 越前 ティップラン アオリイカ 釣果 2026 12",
+      "raw": 8,
+      "relevant": 0,
+      "rejected_no_aori": 8,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:anglers.jp \"敦賀\" 敦賀 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"小橋\" 舞鶴 アオリイカ エギング 2026",
+      "query": "site:johshuya.co.jp \"厨\" 越前 アオリイカ ティップラン 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:anglers.jp \"和田\" 高浜 アオリイカ エギング 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:johshuya.co.jp \"常神\" 常神半島 アオリイカ 深場 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,50 +104,50 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 11",
-      "title": "すまいる（山形県米沢市の就労継続支援B型事業所）｜就労 ...",
-      "domain": "bgatanavi.com"
+      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
+      "title": "Stock Market Close Dec 2, 2026: S&P 500, Dow, Nasdaq",
+      "domain": "portfolio-terminal.com"
     },
     {
-      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 11",
-      "title": "すまいる (山形県米沢市の就労継続支援B型事業所)の詳細情報 ...",
-      "domain": "snabi.jp"
+      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
+      "title": "US Stock Market Today Dec 02, 2026 — S&P 500, Dow ...",
+      "domain": "vittarthi.com"
     },
     {
-      "query": "\"堅海\" 小浜湾 秋イカ エギング 2026 11",
-      "title": "磯海水浴場の1時間天気 週末の天気・紫外線情報【お出かけ ...",
-      "domain": "tenki.jp"
+      "query": "\"菅浜\" 美浜 アオリイカ 陸っぱり 2026 12",
+      "title": "Do Chinese girls like foreign guys? | HiNative",
+      "domain": "hinative.com"
     },
     {
-      "query": "\"堅海\" 小浜湾 秋イカ エギング 2026 11",
-      "title": "磯海水浴場 (鹿児島県)の10日間天気｜雨雲レーダー｜Surf life",
-      "domain": "surf-life.blue"
+      "query": "\"菅浜\" 美浜 アオリイカ 陸っぱり 2026 12",
+      "title": "【こちらがトイレです。】 は 英語 (アメリカ) で何と言います ...",
+      "domain": "ja.hinative.com"
     },
     {
-      "query": "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 11",
-      "title": "単発 市街地再開発 連続性 事例 研究のバイト・求人情報",
-      "domain": "jp.indeed.com"
+      "query": "\"白木\" 敦賀 アオリイカ 釣果 2026 12",
+      "title": "独立行政法人国立病院機構 宇都宮病院",
+      "domain": "utsunomiya.hosp.go.jp"
     },
     {
-      "query": "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 11",
-      "title": "東京都市圏における市街地再開発事業の変遷とその要因 - J ...",
-      "domain": "jstage.jst.go.jp"
+      "query": "\"白木\" 敦賀 アオリイカ 釣果 2026 12",
+      "title": "外来診療のご案内 - 独立行政法人国立病院機構 宇都宮病院",
+      "domain": "utsunomiya.hosp.go.jp"
     },
     {
-      "query": "\"日向\" 美浜 新子 アオリイカ 2026 11",
-      "title": "人身傷害保険の保険金額は無制限にしたほうがいい？",
-      "domain": "life.oricon.co.jp"
+      "query": "\"舞鶴\" 舞鶴 エギング アオリイカ 2026 12",
+      "title": "M2TT",
+      "domain": "www8.mgco.jp"
     },
     {
-      "query": "\"日向\" 美浜 新子 アオリイカ 2026 11",
-      "title": "人身傷害保険の金額は、3000万？5000万？1億？無制限 ...",
-      "domain": "anewleaf.xsrv.jp"
+      "query": "\"舞鶴\" 舞鶴 エギング アオリイカ 2026 12",
+      "title": "温度変換器 熱電対変換器（カップル変換器） - MG CO",
+      "domain": "mgco.jp"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 79,
+  "raw_results": 57,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -156,13 +156,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 11",
-    "\"堅海\" 小浜湾 秋イカ エギング 2026 11",
-    "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 11",
-    "\"日向\" 美浜 新子 アオリイカ 2026 11",
-    "\"敦賀\" 敦賀 アオリイカ 陸っぱり 2026 11",
-    "\"小橋\" 舞鶴 アオリイカ 釣果 2026 11",
-    "\"栗田\" 宮津 エギング アオリイカ 2026 11",
-    "\"越前\" 越前 アオリイカ 釣れた 2026 11"
+    "\"高浜\" 高浜 アオリイカ エギング 2026 12",
+    "\"犬熊\" 小浜湾 遊漁船 アオリイカ 2026 12",
+    "\"常神\" 常神半島 新子 アオリイカ 2026 12",
+    "\"菅浜\" 美浜 アオリイカ 陸っぱり 2026 12",
+    "\"白木\" 敦賀 アオリイカ 釣果 2026 12",
+    "\"舞鶴\" 舞鶴 エギング アオリイカ 2026 12",
+    "\"伊根\" 宮津 アオリイカ 釣れた 2026 12",
+    "\"厨\" 越前 ティップラン アオリイカ 釣果 2026 12"
   ]
 }
