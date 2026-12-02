@@ -68,7 +68,7 @@ test('船の1人あたりレンジを船中総数に変換しない',()=>{
 
 test('魚速索引は岸と船を別レコードとして扱える',()=>{
   const h='<div>昨日の釣果 エギング アオリイカ 2杯 2026-10-07推定都道府県:福井県 市区町村:敦賀市 関連ポイント:敦賀 関連魚種: アオリイカ 釣り方:エギング 推定フィールド:ソルト陸っぱり 情報元:公開SNS 2Click 10/4敦賀沖ボートエギング アオリイカ 5杯 2026-10-05推定都道府県:福井県 市区町村:敦賀市 関連ポイント:敦賀 関連魚種: アオリイカ 釣り方:ティップラン 推定フィールド:ソルトオフショア 情報元:公開SNS 1Click</div>';
-  const rows=c.parseUosoku(h,{id:'u',name:'魚速',url:'https://example.com',region:'敦賀'});
+  const rows=c.parseUosoku(h,{id:'u',name:'魚速',url:'https://example.com',region:'敦賀'},new Date('2026-10-10T00:00:00+09:00').getTime());
   assert.equal(rows.length,2);
   assert.ok(rows.some(x=>x.mode==='shore'));
   assert.ok(rows.some(x=>x.mode==='boat'));

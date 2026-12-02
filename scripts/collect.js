@@ -315,7 +315,7 @@ function parseJohshuya(html, source) {
   return dedupe(rows);
 }
 
-function parseUosoku(html, source) {
+function parseUosoku(html, source, nowMs = Date.now()) {
   const text=stripTags(html);
   const body=text.split(/福井県のおすすめ釣りスポット|本日の激熱釣果情報/)[0];
   const anchors=extractAnchors(html).map(a=>({
@@ -395,7 +395,7 @@ function parseUosoku(html, source) {
   }
   return dedupe(rows).filter(x=>{
     const d=new Date(x.date+'T00:00:00+09:00').getTime();
-    return Number.isFinite(d) && (Date.now()-d)<=35*86400000 && (Date.now()-d)>=-86400000;
+    return Number.isFinite(d) && (nowMs-d)<=35*86400000 && (nowMs-d)>=-86400000;
   });
 }
 
