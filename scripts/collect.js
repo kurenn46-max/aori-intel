@@ -530,10 +530,27 @@ function parseTsurirepo(html, source, now=new Date()){
   return results;
 }
 
-async function fetchText(url) {
-  const r=await fetch(url,{headers:{'user-agent':'Mozilla/5.0 AORI-INTEL/1.0 (+GitHub Actions)'}});
-  if(!r.ok) throw new Error(`${r.status} ${r.statusText}`);
-  return await r.text();
+async function fetchText(url, options = {}) {
+  // Retry exactly once, only for transient failures (5xx or network errors).
+  // 4xx responses (401/403/404/429) are not retried: they will not heal in
+  // seconds and retrying them would add load against the source's wishes.
+  const retries = options.retries ?? 1;
+  const delayMs = options.retryDelayMs ?? 1500;
+  let lastError;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    if (attempt > 0 && delayMs > 0) await new Promise(r => setTimeout(r, delayMs));
+    let r;
+    try {
+      r = await fetch(url, {headers:{'user-agent':'Mozilla/5.0 AORI-INTEL/1.0 (+GitHub Actions)'}});
+    } catch (e) {
+      lastError = e;
+      continue;
+    }
+    if (r.ok) return await r.text();
+    lastError = new Error(`${r.status} ${r.statusText}`);
+    if (r.status < 500) throw lastError;
+  }
+  throw lastError;
 }
 function loadJson(file,fallback) { try{return JSON.parse(fs.readFileSync(file,'utf8'));}catch{return fallback;} }
 function saveJson(file,data){fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n');}
@@ -609,5 +626,5 @@ async function collect() {
   console.log(`catches=${catches.length} setnet=${setnet.length}`);
 }
 
-module.exports={normalizeSpace,stripTags,classifyMode,normalizeRegion,ordinalClaim,parseYamaria,groupSessions,parseJfObama,parseWakasaArticle,parseAnglersFishing,parseChowari,parseJohshuya,parseUosoku,parseTsurirepo,speciesFromText};
+module.exports={normalizeSpace,stripTags,classifyMode,normalizeRegion,ordinalClaim,parseYamaria,groupSessions,parseJfObama,parseWakasaArticle,parseAnglersFishing,parseChowari,parseJohshuya,parseUosoku,parseTsurirepo,speciesFromText,fetchText};
 if(require.main===module) collect().catch(e=>{console.error(e);process.exit(1);});
