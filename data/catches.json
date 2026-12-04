@@ -1,5 +1,61 @@
 [
   {
+    "id": "session-a35197019c1d89c9",
+    "date": "2026-12-04",
+    "time": "21:22〜23:00",
+    "region": "越前",
+    "subregion": "越前",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 3,
+    "confirmed_events": 3,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g以下",
+    "max_size_text": "100g以下",
+    "angler": "エディ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 越前",
+    "source_url": "https://www.yamaria.com/catches/1331490",
+    "notes": "なかなかエギングに行けず、行けるタイミングの日は大荒れの時🌊🌪️ やっと今日は出来そうと海へきたけどいつものポイントは波がうねっててまともにエギングできなかった。 しぶしぶ漁港にIN！ 切れ藻を引っかけたと思ったらこんなおチビちゃん！！！ 12月だってのに新子サイズ🦑 もう12月なのに🦑 詳細ページ → / この子の前に身ギレ。 今日の港内にはおチビしかいないのかな🦑 詳細ページ → / 今日はちびっ子パラダイスで終了🦑 良形は沖の深場から出て来なかったのかな 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-6310abe5e1a99e78",
+      "yamaria-event-c1b29f9fbf032d37",
+      "yamaria-event-d63f0f1c9a093d23"
+    ]
+  },
+  {
+    "id": "session-aba1d0032f1207ed",
+    "date": "2026-12-04",
+    "time": "18:36",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "ももんが",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1331327",
+    "notes": "今年は暖かいからかまだ釣れてます 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-1782df3cab85bedd"
+    ]
+  },
+  {
     "id": "session-eb76ff4c898bf1e1",
     "date": "2026-12-03",
     "time": "01:06〜01:44",
@@ -191,6 +247,34 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-0cbcb9d2e3632d63"
+    ]
+  },
+  {
+    "id": "session-df0faf8b13f56814",
+    "date": "2026-12-02",
+    "time": "03:07〜03:50",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g / 500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "TJ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1331429",
+    "notes": "可愛いサイズ 詳細ページ → / 恐らく今年最後の一杯です🦑 初めて使ったクラクラウッディ⭐️ ドシャローでかかりました 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-d29bb91a1badb737",
+      "yamaria-event-6e8f6718add85ec2"
     ]
   },
   {
@@ -520,7 +604,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（月）小潮 アオリイカ 波高： 低い。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:46 日の入 16:43 月の出 22:54 月の入 11:43 天気 晴れ 気温 14℃ / 4℃ 気圧 1028.6hPa 風 南南東 2.7m/s 波 北 1.1m/s 水温 18.1℃ 潮 小潮 月齢 20.8 BI 7.7 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 5日前 釣り",
+    "notes": "（月）小潮 アオリイカ 波高： 低い。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:46 日の入 16:43 月の出 22:54 月の入 11:43 天気 晴れ 気温 14℃ / 4℃ 気圧 1028.6hPa 風 南南東 2.7m/s 波 北 1.1m/s 水温 18.1℃ 潮 小潮 月齢 20.8 BI 7.7 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 6日前 釣り",
     "verified": true
   },
   {
