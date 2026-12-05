@@ -1,5 +1,70 @@
 [
   {
+    "id": "setnet-wakasa-a346183a035689ed",
+    "date": "2026-12-05",
+    "region": "小浜湾・若狭町",
+    "fishery": "定置網",
+    "gear": "定置網",
+    "gear_attribution": "confirmed",
+    "aori_present": true,
+    "species": [
+      {
+        "name": "アオリイカ",
+        "signal": "target",
+        "amount": null
+      },
+      {
+        "name": "ウチワハギ",
+        "signal": "other",
+        "amount": null
+      },
+      {
+        "name": "サゴシ",
+        "signal": "indirect_predator_signal",
+        "amount": null
+      },
+      {
+        "name": "サワラ",
+        "signal": "indirect_predator_signal",
+        "amount": null
+      },
+      {
+        "name": "ツバス",
+        "signal": "indirect_predator_signal",
+        "amount": null
+      },
+      {
+        "name": "スズキ",
+        "signal": "indirect_predator_signal",
+        "amount": null
+      },
+      {
+        "name": "マダイ",
+        "signal": "other",
+        "amount": null
+      },
+      {
+        "name": "アジ",
+        "signal": "direct_bait",
+        "amount": null
+      },
+      {
+        "name": "サバ",
+        "signal": "direct_bait",
+        "amount": null
+      },
+      {
+        "name": "タイ",
+        "signal": "other",
+        "amount": null
+      }
+    ],
+    "source": "若狭小浜 おさかな探訪記",
+    "source_url": "https://seiza-design.com/blog/archives/28590",
+    "confidence": "定置網帰属が記事で明示",
+    "notes": "数量は明記分のみ。未公表量は補完しない。"
+  },
+  {
     "id": "setnet-jf-2026-12-04",
     "date": "2026-12-04",
     "region": "小浜湾",
@@ -332,33 +397,5 @@
     "source_url": "https://jf-obama.com/catchinfo/",
     "confidence": "定置水揚げあり・魚種帰属は限定",
     "notes": "おはようございます。 カニ曳きは、福井県下全船休漁です。明日協議して次の出漁日を決めるそうです。 今朝は、底曳・延縄・定置その他の水揚げがありました。"
-  },
-  {
-    "id": "setnet-wakasa-120a222c2785fe45",
-    "date": "2026-11-04",
-    "region": "小浜湾・若狭町",
-    "fishery": "定置網",
-    "gear": "定置網",
-    "gear_attribution": "mixed_or_general",
-    "aori_present": false,
-    "species": [],
-    "source": "若狭小浜 おさかな探訪記",
-    "source_url": "https://seiza-design.com/blog/archives/27842",
-    "confidence": "定置と他漁法が混在し魚種帰属不能",
-    "notes": "混合集荷のため定置網指標には算入しない。"
-  },
-  {
-    "id": "setnet-jf-2026-11-04",
-    "date": "2026-11-04",
-    "region": "小浜湾",
-    "fishery": "小浜市漁協 市場水揚げ",
-    "gear": "定置網",
-    "gear_attribution": "mixed_or_general",
-    "aori_present": false,
-    "species": [],
-    "source": "小浜市漁業協同組合 水揚げ情報",
-    "source_url": "https://jf-obama.com/catchinfo/",
-    "confidence": "定置水揚げあり・魚種帰属は限定",
-    "notes": "おはようございます。今日はいいお天気です。もうすぐカニが解禁ですね🦀 今朝は定置のみ水揚げがありました。 現在、延縄・底曳出漁中です。"
   }
 ]
