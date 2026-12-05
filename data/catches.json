@@ -1,5 +1,114 @@
 [
   {
+    "id": "session-85907f1476287491",
+    "date": "2026-12-05",
+    "time": "18:58〜19:02",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "コハク",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1331812",
+    "notes": "新しい偏光グラスで試し釣り 詳細ページ → / 新しい偏光グラスの試し釣り 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-bb955f54518a9ced",
+      "yamaria-event-9dcadebf8ae0a6d1"
+    ]
+  },
+  {
+    "id": "session-cd507cb1f6297261",
+    "date": "2026-12-05",
+    "time": "13:40",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g以下",
+    "max_size_text": "100g以下",
+    "angler": "いし",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1331767",
+    "notes": "小さかったのでリリースです 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-d18d95c5a7a27a21"
+    ]
+  },
+  {
+    "id": "session-b84aa8831ebc2b83",
+    "date": "2026-12-05",
+    "time": "08:34",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "Momo",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1331717",
+    "notes": "時間がせまってきて、最後の最後に最高のいっぱい(^o^)vよかったぁ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-154e524828b034ac"
+    ]
+  },
+  {
+    "id": "session-f4383c5e3930e880",
+    "date": "2026-12-05",
+    "time": "06:20",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "すぎやん",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1331631",
+    "notes": "夜は1杯でその後続かず、仮眠してからの朝マズメ…９月頃の大きさの新子が…（笑） で、この後続かず終了😅 厳しいですw 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-6c16078ed3ce23cb"
+    ]
+  },
+  {
     "id": "session-fdcf50e7cba56e76",
     "date": "2026-12-05",
     "time": "06:02",
@@ -27,7 +136,7 @@
     ]
   },
   {
-    "id": "session-9a96d12f90a701c8",
+    "id": "session-95b0a005db7a8b72",
     "date": "2026-12-05",
     "time": "04:18〜06:39",
     "region": "宮津",
@@ -50,8 +159,8 @@
     "notes": "朝マヅメ狙いに出撃。 到着して１０分ぐらいで沖でヒット〜 食べごろサイズ来ました。 詳細ページ → / プチ移動して、カクテルオレンジに変えてすぐにヒット〜 これもまた食べごろサイズ来ました^_^ 詳細ページ → / 周りが少し明るくなってきたので、ムラチェにエギチェンジしてすぐにヒット〜! 少しええサイズ来ました〜。 その後はサゴシカッターアタリが増えてきたので被害拡大前に撤退しました… 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-2a274b44a9f69d5f",
       "yamaria-event-10414f4e9d0a1a06",
+      "yamaria-event-2a274b44a9f69d5f",
       "yamaria-event-dcbbe1ab34cf056f"
     ]
   },
@@ -82,6 +191,33 @@
       "yamaria-event-6310abe5e1a99e78",
       "yamaria-event-c1b29f9fbf032d37",
       "yamaria-event-d63f0f1c9a093d23"
+    ]
+  },
+  {
+    "id": "session-c0e1484790938e5a",
+    "date": "2026-12-04",
+    "time": "20:23",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "すぎやん",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1331630",
+    "notes": "到着して３投目でボウズ回避（笑） 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-c9ae17cdc852c439"
     ]
   },
   {
@@ -137,6 +273,33 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-1782df3cab85bedd"
+    ]
+  },
+  {
+    "id": "session-17f417ec5bde8993",
+    "date": "2026-12-04",
+    "time": "13:41",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "800g〜1kg",
+    "max_size_text": "800g〜1kg",
+    "angler": "るぱん",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1331827",
+    "notes": "シャクったあとフォール中に引っ張っていくようなあたりが 合わせるも何も感触なし んっ？風の影響かな？って思いそのままフォールさせていると また引っ張っていくようなあたりが 合わせるもまた何も感触なし やっぱり風かぁって思っていたら また引っ張っていくあたりがあり合わせるとヒット やっぱりイカでした🦑 帰って計測すると850g 今期最高の大きさでした🙌 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-08aa11fed2303adc"
     ]
   },
   {
@@ -277,6 +440,34 @@
       "yamaria-event-9cff3b6bf54fa377",
       "yamaria-event-ce444f39950740eb",
       "yamaria-event-da78ef500830512d"
+    ]
+  },
+  {
+    "id": "session-585346a23aea375c",
+    "date": "2026-12-02",
+    "time": "19:16〜19:52",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "サーフ・砂浜・ゴロタ浜",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g / 300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "ちゃんなお",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1331702",
+    "notes": "もういっちょ 詳細ページ → / もういっちょ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-a6ad3ded987fd033",
+      "yamaria-event-14b102784e5bfd2e"
     ]
   },
   {
@@ -473,6 +664,33 @@
     ]
   },
   {
+    "id": "session-e46a1b5bdfc1af8d",
+    "date": "2026-12-01",
+    "time": "22:52",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "サーフ・砂浜・ゴロタ浜",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "ちゃんなお",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1331700",
+    "notes": "ベイトについてます 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-f7b6c6053d285987"
+    ]
+  },
+  {
     "id": "session-ecc7f9eed9b555f0",
     "date": "2026-12-01",
     "time": "22:50",
@@ -553,6 +771,33 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-d6572f00abbd5631"
+    ]
+  },
+  {
+    "id": "session-b84861924b76c223",
+    "date": "2026-12-01",
+    "time": "19:13",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "だい",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1331709",
+    "notes": "控えめなイカパンチからのスーー とわかりやすい当たりでした。 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-54f11bc5dca2a54f"
     ]
   },
   {
@@ -2788,31 +3033,6 @@
     "source": "SUPER VIKING 釣果",
     "source_url": "https://www.chowari.jp/ship/00107/catch/",
     "notes": "（木）若潮 アオリイカ 竿頭10匹 今日は南風少し強くおまけに潮速く釣り辛かったですが、 お客様の頑張りで何とか釣果になりました。 しばらく時化休みです。時化後期待したいですね。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「SUPER VIKING」の 予約プランを見る 「SUPER VIKING」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:22 日の入 16:59 月の出 02:07 月の入 14:36 天気 晴れ後一時雨 気温 24℃ / 14℃ 気圧 1014.7hPa 風 南 0.7m/s 波 北 0.5m/s 水温 21.9℃ 潮 若潮 月齢",
-    "verified": true
-  },
-  {
-    "id": "johshuya-086b96db4fac61e2",
-    "date": "2026-11-04",
-    "time": null,
-    "region": "敦賀",
-    "subregion": "敦賀",
-    "mode": "shore",
-    "method": "エギング",
-    "place_type": "詳細不明",
-    "catch_count": null,
-    "confirmed_events": null,
-    "claimed_count": null,
-    "count_source": "report_only",
-    "count_basis": "reported",
-    "duration_hours": null,
-    "cpue": null,
-    "size_text": null,
-    "max_size_text": null,
-    "angler": "K様よりエギングでのアオリイカ釣果情報をいただきました♪いつも情報のご提供ありがとうございます！ 夕マズメ時にエギ王K3.０号の軍艦グリーンにて！ヒットレンジはボトム付近だそうです。 お疲れのところお立ち寄りくださいまして、ありがとうございました。道中、お気を付けてお帰り下さいませ。 次の10件を見る",
-    "confidence": "現地釣具店・実釣/持込情報",
-    "source": "上州屋 新敦賀店",
-    "source_url": "https://johshuya.co.jp/shop/choka.php?s=151",
-    "notes": "釣り場 釣り人 K様よりエギングでのアオリイカ釣果情報をいただきました♪いつも情報のご提供ありがとうございます！ 夕マズメ時にエギ王K3.０号の軍艦グリーンにて！ヒットレンジはボトム付近だそうです。 お疲れのところお立ち寄りくださいまして、ありがとうございました。道中、お気を付けてお帰り下さいませ。 次の10件を見る",
     "verified": true
   },
   {
