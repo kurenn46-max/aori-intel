@@ -1,41 +1,41 @@
 {
-  "checked_at": "2026-12-05T10:54:26.688Z",
+  "checked_at": "2026-12-05T19:23:12.746Z",
   "sources": [
     {
       "source": "エギCOM 小浜",
-      "checked_at": "2026-12-05T10:54:05.219Z",
+      "checked_at": "2026-12-05T19:22:54.526Z",
       "status": "ok",
-      "new_count": 6,
+      "new_count": 3,
       "note": null,
-      "parsed_count": 6
+      "parsed_count": 7
     },
     {
       "source": "エギCOM 敦賀",
-      "checked_at": "2026-12-05T10:54:05.894Z",
+      "checked_at": "2026-12-05T19:22:55.047Z",
       "status": "ok",
-      "new_count": 0,
+      "new_count": 1,
+      "note": null,
+      "parsed_count": 5
+    },
+    {
+      "source": "エギCOM 丹後",
+      "checked_at": "2026-12-05T19:22:55.426Z",
+      "status": "ok",
+      "new_count": 3,
       "note": null,
       "parsed_count": 4
     },
     {
-      "source": "エギCOM 丹後",
-      "checked_at": "2026-12-05T10:54:06.263Z",
-      "status": "ok",
-      "new_count": 0,
-      "note": null,
-      "parsed_count": 5
-    },
-    {
       "source": "エギCOM 宮津",
-      "checked_at": "2026-12-05T10:54:06.534Z",
+      "checked_at": "2026-12-05T19:22:55.684Z",
       "status": "ok",
-      "new_count": 5,
+      "new_count": 8,
       "note": null,
-      "parsed_count": 5
+      "parsed_count": 3
     },
     {
       "source": "エギCOM 舞鶴",
-      "checked_at": "2026-12-05T10:54:06.752Z",
+      "checked_at": "2026-12-05T19:22:55.873Z",
       "status": "ok",
       "new_count": 1,
       "note": null,
@@ -43,7 +43,7 @@
     },
     {
       "source": "エギCOM 越前",
-      "checked_at": "2026-12-05T10:54:06.932Z",
+      "checked_at": "2026-12-05T19:22:56.069Z",
       "status": "ok",
       "new_count": 1,
       "note": null,
@@ -51,7 +51,7 @@
     },
     {
       "source": "上州屋 新敦賀店",
-      "checked_at": "2026-12-05T10:54:07.129Z",
+      "checked_at": "2026-12-05T19:22:56.260Z",
       "status": "ok",
       "new_count": 0,
       "note": null,
@@ -59,7 +59,7 @@
     },
     {
       "source": "上州屋 新福井店",
-      "checked_at": "2026-12-05T10:54:08.128Z",
+      "checked_at": "2026-12-05T19:22:57.190Z",
       "status": "no_new",
       "new_count": 0,
       "note": "店舗公開釣果に直近アオリ情報なし",
@@ -67,7 +67,7 @@
     },
     {
       "source": "フィッシングポイント 越前",
-      "checked_at": "2026-12-05T10:54:09.246Z",
+      "checked_at": "2026-12-05T19:22:58.241Z",
       "status": "ok",
       "new_count": 0,
       "note": null,
@@ -75,7 +75,7 @@
     },
     {
       "source": "かどや丸 釣果",
-      "checked_at": "2026-12-05T10:54:16.583Z",
+      "checked_at": "2026-12-05T19:23:04.036Z",
       "status": "ok",
       "new_count": 0,
       "note": null,
@@ -83,7 +83,7 @@
     },
     {
       "source": "川代丸 釣果",
-      "checked_at": "2026-12-05T10:54:17.829Z",
+      "checked_at": "2026-12-05T19:23:05.092Z",
       "status": "ok",
       "new_count": 1,
       "note": null,
@@ -91,15 +91,15 @@
     },
     {
       "source": "SUPER VIKING 釣果",
-      "checked_at": "2026-12-05T10:54:18.759Z",
+      "checked_at": "2026-12-05T19:23:05.915Z",
       "status": "ok",
-      "new_count": 0,
+      "new_count": 1,
       "note": null,
       "parsed_count": 5
     },
     {
       "source": "つりれぽ 宮本丸（舞鶴）",
-      "checked_at": "2026-12-05T10:54:19.624Z",
+      "checked_at": "2026-12-05T19:23:06.641Z",
       "status": "no_new",
       "new_count": 0,
       "note": "直近のアオリ釣果記録を確認できず",
@@ -107,15 +107,15 @@
     },
     {
       "source": "つりれぽ 海生丸（若狭大島）",
-      "checked_at": "2026-12-05T10:54:19.853Z",
+      "checked_at": "2026-12-05T19:23:06.849Z",
       "status": "ok",
       "new_count": 0,
       "note": null,
-      "parsed_count": 8
+      "parsed_count": 7
     },
     {
       "source": "魚速 福井県アオリイカ",
-      "checked_at": "2026-12-05T10:54:19.910Z",
+      "checked_at": "2026-12-05T19:23:06.963Z",
       "status": "blocked",
       "new_count": 0,
       "note": "Error: 403 Forbidden",
@@ -123,7 +123,7 @@
     },
     {
       "source": "魚速 敦賀アオリイカ",
-      "checked_at": "2026-12-05T10:54:19.982Z",
+      "checked_at": "2026-12-05T19:23:07.104Z",
       "status": "no_new",
       "new_count": 0,
       "note": "魚速の公開一覧から直近アオリ情報を抽出できず",
@@ -131,7 +131,7 @@
     },
     {
       "source": "魚速 音海アオリイカ",
-      "checked_at": "2026-12-05T10:54:21.054Z",
+      "checked_at": "2026-12-05T19:23:07.898Z",
       "status": "blocked",
       "new_count": 0,
       "note": "Error: 403 Forbidden",
@@ -139,7 +139,7 @@
     },
     {
       "source": "魚速 若狭湾アオリイカ",
-      "checked_at": "2026-12-05T10:54:21.097Z",
+      "checked_at": "2026-12-05T19:23:07.946Z",
       "status": "no_new",
       "new_count": 0,
       "note": "魚速の公開一覧から直近アオリ情報を抽出できず",
@@ -147,7 +147,7 @@
     },
     {
       "source": "小浜市漁業協同組合 水揚げ情報",
-      "checked_at": "2026-12-05T10:54:22.173Z",
+      "checked_at": "2026-12-05T19:23:08.785Z",
       "status": "ok",
       "new_count": 0,
       "note": null,
@@ -155,7 +155,7 @@
     },
     {
       "source": "若狭小浜 おさかな探訪記",
-      "checked_at": "2026-12-05T10:54:23.788Z",
+      "checked_at": "2026-12-05T19:23:10.374Z",
       "status": "ok",
       "new_count": 0,
       "note": null,
