@@ -369,33 +369,5 @@
     "source_url": "https://seiza-design.com/blog/archives/27965",
     "confidence": "定置と他漁法が混在し魚種帰属不能",
     "notes": "混合集荷のため定置網指標には算入しない。"
-  },
-  {
-    "id": "setnet-wakasa-5907775e0804e74e",
-    "date": "2026-11-05",
-    "region": "小浜湾・若狭町",
-    "fishery": "定置網",
-    "gear": "定置網",
-    "gear_attribution": "mixed_or_general",
-    "aori_present": false,
-    "species": [],
-    "source": "若狭小浜 おさかな探訪記",
-    "source_url": "https://seiza-design.com/blog/archives/27889",
-    "confidence": "定置と他漁法が混在し魚種帰属不能",
-    "notes": "混合集荷のため定置網指標には算入しない。"
-  },
-  {
-    "id": "setnet-jf-2026-11-05",
-    "date": "2026-11-05",
-    "region": "小浜湾",
-    "fishery": "小浜市漁協 市場水揚げ",
-    "gear": "定置網",
-    "gear_attribution": "mixed_or_general",
-    "aori_present": false,
-    "species": [],
-    "source": "小浜市漁業協同組合 水揚げ情報",
-    "source_url": "https://jf-obama.com/catchinfo/",
-    "confidence": "定置水揚げあり・魚種帰属は限定",
-    "notes": "おはようございます。 カニ曳きは、福井県下全船休漁です。明日協議して次の出漁日を決めるそうです。 今朝は、底曳・延縄・定置その他の水揚げがありました。"
   }
 ]
