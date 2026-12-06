@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-06T01:04:07.059Z",
+  "checked_at": "2026-12-06T08:58:15.274Z",
   "provider": "search_irrelevant",
-  "search_round": 124,
+  "search_round": 125,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -11,91 +11,91 @@
     "舞鶴",
     "宮津",
     "越前",
+    "美浜",
     "高浜",
     "常神半島",
-    "美浜",
     "越前"
   ],
   "query_stats": [
     {
-      "query": "\"高浜\" 高浜 アオリイカ エギング 2026 12",
+      "query": "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"泊\" 小浜湾 遊漁船 アオリイカ 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
+      "query": "\"堅海\" 小浜湾 新子 アオリイカ 2026 12",
       "raw": 9,
       "relevant": 0,
       "rejected_no_aori": 9,
       "rejected_no_region": 0
     },
     {
-      "query": "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"小橋\" 舞鶴 エギング アオリイカ 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"栗田\" 宮津 アオリイカ 釣れた 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"越前\" 越前 ティップラン アオリイカ 釣果 2026 12",
-      "raw": 8,
-      "relevant": 0,
-      "rejected_no_aori": 8,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"音海\" 高浜 アオリイカ アオリイカ 2026",
+      "query": "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"神子\" 常神半島 アオリイカ ティップラン 2026",
+      "query": "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"白木\" 敦賀 エギング アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"日向\" 美浜 アオリイカ エギング 2026",
+      "query": "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"梅浦\" 越前 アオリイカ 深場 2026",
+      "query": "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"厨\" 越前 アオリイカ エギング 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:anglers.jp \"美浜\" 美浜 アオリイカ ティップラン 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:johshuya.co.jp \"和田\" 高浜 アオリイカ エギング 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:anglers.jp \"常神\" 常神半島 アオリイカ 深場 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:johshuya.co.jp \"越前\" 越前 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,50 +104,30 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"泊\" 小浜湾 遊漁船 アオリイカ 2026 12",
-      "title": "予防接種スケジュール 2026年度 (2026年4月1日～)",
-      "domain": "id-info.jihs.go.jp"
+      "query": "\"堅海\" 小浜湾 新子 アオリイカ 2026 12",
+      "title": "岸本斉史 (漫画家)の年収は？『ナルト』原作者の収入源や総 ...",
+      "domain": "youtubelib.com"
     },
     {
-      "query": "\"泊\" 小浜湾 遊漁船 アオリイカ 2026 12",
-      "title": "予防接種・ワクチン情報｜厚生労働省 - mhlw.go.jp",
-      "domain": "mhlw.go.jp"
+      "query": "\"堅海\" 小浜湾 新子 アオリイカ 2026 12",
+      "title": "岸本斉史、現在は原作や監修。年収数億で資産は – NBKomputer",
+      "domain": "nbkomputer.com"
     },
     {
-      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
-      "title": "【閉店】ガスト 松本高宮店 - 南松本/ファミレス | 食べログ",
-      "domain": "tabelog.com"
+      "query": "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
+      "title": "【公式】由布院温泉 杜の湯 ゆふいん泰葉 全国的に珍しい『青 ...",
+      "domain": "yasuha.co.jp"
     },
     {
-      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
-      "title": "長野松本市の開店・閉店【2026年最新】新店オープン・閉店まとめ",
-      "domain": "kaiten-heiten-map.com"
-    },
-    {
-      "query": "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
-      "title": "官報とは？掲載理由や目的・閲覧方法などを解説【大阪の ...",
-      "domain": "umeda-law.com"
-    },
-    {
-      "query": "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
-      "title": "官報公告とは？掲載が必要なケースや費用・手続きの流れを ...",
-      "domain": "biz.moneyforward.com"
-    },
-    {
-      "query": "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-      "title": "Self-Managed Feature Comparison - GitLab",
-      "domain": "about.gitlab.com"
-    },
-    {
-      "query": "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-      "title": "features · GitLab",
-      "domain": "gitlab.com"
+      "query": "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
+      "title": "日帰り入浴｜由布院の青湯を貸切露天風呂で - ゆふいん泰葉 ...",
+      "domain": "yasuha.co.jp"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 67,
+  "raw_results": 19,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -156,13 +136,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"高浜\" 高浜 アオリイカ エギング 2026 12",
-    "\"泊\" 小浜湾 遊漁船 アオリイカ 2026 12",
-    "\"常神\" 常神半島 新子 アオリイカ 2026 12",
-    "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
-    "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-    "\"小橋\" 舞鶴 エギング アオリイカ 2026 12",
-    "\"栗田\" 宮津 アオリイカ 釣れた 2026 12",
-    "\"越前\" 越前 ティップラン アオリイカ 釣果 2026 12"
+    "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
+    "\"堅海\" 小浜湾 新子 アオリイカ 2026 12",
+    "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
+    "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
+    "\"白木\" 敦賀 エギング アオリイカ 2026 12",
+    "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
+    "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
+    "\"厨\" 越前 アオリイカ エギング 2026 12"
   ]
 }

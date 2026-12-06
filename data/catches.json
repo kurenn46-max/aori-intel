@@ -27,6 +27,33 @@
     ]
   },
   {
+    "id": "session-15e2351cf9fd5812",
+    "date": "2026-12-05",
+    "time": "21:52",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "jack-o",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1332298",
+    "notes": "潮の流れと風強かった 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-65d6733d3b4b6780"
+    ]
+  },
+  {
     "id": "session-32f1dc706819e363",
     "date": "2026-12-05",
     "time": "21:21",
@@ -81,6 +108,33 @@
     ]
   },
   {
+    "id": "session-a36ffba74354efac",
+    "date": "2026-12-05",
+    "time": "20:30",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "モーリタニア",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1332225",
+    "notes": "今日はエギ王の色んなカラーを試してみたけどやはり釣れるのは軍艦グリーンだけ 3.5号は当たりなく、釣れるのは3号だけ 久しぶりに土曜日の釣りだったが立ち入り禁止箇所にズケズケ入って釣りをしたり、明らかに迷惑になりそうな路駐などマナーの悪い釣り人が多くいつか釣り禁にならないかとヤキモキ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-e36ba950076fd682"
+    ]
+  },
+  {
     "id": "session-22e7f0df4004b060",
     "date": "2026-12-05",
     "time": "18:58〜19:02",
@@ -106,6 +160,60 @@
     "event_ids": [
       "yamaria-event-9dcadebf8ae0a6d1",
       "yamaria-event-bb955f54518a9ced"
+    ]
+  },
+  {
+    "id": "session-63d8d4ca4e818a72",
+    "date": "2026-12-05",
+    "time": "17:54",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "Lantisrz",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1332264",
+    "notes": "釣り納めかな？ もう一回位行けるか 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-979dad93bc67933a"
+    ]
+  },
+  {
+    "id": "session-beea388f14183b74",
+    "date": "2026-12-05",
+    "time": "17:31",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "うにうに",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1332247",
+    "notes": "夜は嵐でしたー、 あたりはボチボチあるが乗せられず２杯止まりでした、 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-251464cc60eea6ac"
     ]
   },
   {
@@ -164,16 +272,16 @@
     ]
   },
   {
-    "id": "session-91ef3e94193f96d0",
+    "id": "session-78387ef655758893",
     "date": "2026-12-05",
-    "time": "16:44〜17:15",
+    "time": "16:44〜18:31",
     "region": "宮津",
     "subregion": "丹後",
     "mode": "shore",
     "method": "エギング",
     "place_type": "磯",
-    "catch_count": 3,
-    "confirmed_events": 3,
+    "catch_count": 5,
+    "confirmed_events": 5,
     "claimed_count": null,
     "count_source": "posted_events",
     "duration_hours": null,
@@ -183,12 +291,14 @@
     "angler": "AQUA",
     "confidence": "写真付き実釣",
     "source": "エギCOM 丹後",
-    "source_url": "https://www.yamaria.com/catches/1331996",
-    "notes": "向かい風でベイトが足元側へ押し寄せられているエリアにエントリー。飛距離は若干おちるけど、我慢できるレベルで釣り開始。右手前からから左奥へ払い出し気味の潮に乗せてエギをドリフト。二投目で幸先よくゲット。 詳細ページ → / 日没前にベイトがザワザワ。テンションフォール中にグイって来ました。 詳細ページ → / 日没の一時的に活性の高いタイミング。フォールでのアタリを逃さないように集中していると、押さえ込むよう抱いてきました。 詳細ページ →",
+    "source_url": "https://www.yamaria.com/catches/1332283",
+    "notes": "向かい風でベイトが足元側へ押し寄せられているエリアにエントリー。飛距離は若干おちるけど、我慢できるレベルで釣り開始。右手前からから左奥へ払い出し気味の潮に乗せてエギをドリフト。二投目で幸先よくゲット。 詳細ページ → / 日没前にベイトがザワザワ。テンションフォール中にグイって来ました。 詳細ページ → / 日没の一時的に活性の高いタイミング。フォールでのアタリを逃さないように集中していると、押さえ込むよう抱いてきました。 詳細ページ → / 沖への払い出しの潮が結構効いている状況。しゃくった後はラインを少し送り込んでフォール。ラインにテンションがかかるタイミングでゆっくり横引きマキマキを入れるとティップが入りました。 詳細ページ → / 日没の一時的な高活性は落ち着き、少しアタリのない時間が経過。足元のカケアガリで根掛かりしないようにゆっくり巻き上げていると抱いて来ました。 詳細ページ →",
     "verified": true,
     "event_ids": [
       "yamaria-event-625d0a22df8de409",
       "yamaria-event-7c31604ea653bef3",
+      "yamaria-event-8e70770fb92c9395",
+      "yamaria-event-f778e87fe2fed1eb",
       "yamaria-event-f9f9c7fb670378cf"
     ]
   },
@@ -2057,6 +2167,33 @@
     ]
   },
   {
+    "id": "session-c814abd9737f7f7f",
+    "date": "2026-11-14",
+    "time": "15:23",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "boat",
+    "method": "エギング",
+    "place_type": "ボート・船",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "1kg〜2kg",
+    "max_size_text": "1kg〜2kg",
+    "angler": "akio_star",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1332251",
+    "notes": "最後の1杯が通信不具合の影響で上がってなかったので載せておきます。 まだ温かいんでもしかしたらまだ釣れそうですね♪ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-1a5eb6ebaa1a3710"
+    ]
+  },
+  {
     "id": "fishingpoint-a584a36edcbdf273",
     "date": "2026-11-14",
     "time": null,
@@ -2368,11 +2505,11 @@
     "cpue": null,
     "size_text": null,
     "max_size_text": null,
-    "angler": "36位のOP様 敦賀周辺、アオリイカ情報いただきました！ なんと3杯(｀ー´)ノ そろそろアオリ後半戦、出たらでかいのでますよ～ 寒い中釣果情報いただきありがとうございます、又宜しくお願いします！ ここ最近北西風が強く海が荒れる日が増えてきました、まだまだ楽しめますが 寒さ対策や天候など注視して敦賀の釣り楽しんでくださいね。 ‘26 11月08日 福井県 新敦賀店 --> 登録日：2026年11月11日 画像をクリックすると、拡大画像が表示されます",
+    "angler": "36位のOP様 敦賀周辺、アオリイカ情報いただきました！ なんと3杯(｀ー´)ノ そろそろアオリ後半戦、出たらでかいのでますよ～ 寒い中釣果情報いただきありがとうございます、又宜しくお願いします！ ここ最近北西風が強く海が荒れる日が増えてきました、まだまだ楽しめますが 寒さ対策や天候など注視して敦賀の釣り楽しんでくださいね。 次の10件を見る",
     "confidence": "現地釣具店・実釣/持込情報",
     "source": "上州屋 新敦賀店",
     "source_url": "https://johshuya.co.jp/shop/choka.php?s=151",
-    "notes": "曇り アオリイカ 0.25 - 0.40 kg 合計 3 匹 釣り場 敦賀周辺 釣り人 36位のOP様 敦賀周辺、アオリイカ情報いただきました！ なんと3杯(｀ー´)ノ そろそろアオリ後半戦、出たらでかいのでますよ～ 寒い中釣果情報いただきありがとうございます、又宜しくお願いします！ ここ最近北西風が強く海が荒れる日が増えてきました、まだまだ楽しめますが 寒さ対策や天候など注視して敦賀の釣り楽しんでくださいね。 ‘26 11月08日 福井県 新敦賀店 --> 登録日：2026年11月11日 画像をクリックすると、拡大画像が表示されます",
+    "notes": "曇り アオリイカ 0.25 - 0.40 kg 合計 3 匹 釣り場 敦賀周辺 釣り人 36位のOP様 敦賀周辺、アオリイカ情報いただきました！ なんと3杯(｀ー´)ノ そろそろアオリ後半戦、出たらでかいのでますよ～ 寒い中釣果情報いただきありがとうございます、又宜しくお願いします！ ここ最近北西風が強く海が荒れる日が増えてきました、まだまだ楽しめますが 寒さ対策や天候など注視して敦賀の釣り楽しんでくださいね。 次の10件を見る",
     "verified": true
   },
   {
