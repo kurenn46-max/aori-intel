@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-06T08:58:15.274Z",
+  "checked_at": "2026-12-06T17:59:51.589Z",
   "provider": "search_irrelevant",
-  "search_round": 125,
+  "search_round": 126,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -11,91 +11,91 @@
     "舞鶴",
     "宮津",
     "越前",
+    "常神半島",
     "美浜",
     "高浜",
-    "常神半島",
     "越前"
   ],
   "query_stats": [
     {
-      "query": "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
-      "raw": 0,
+      "query": "\"内浦\" 高浜 新子 アオリイカ 2026 12",
+      "raw": 11,
       "relevant": 0,
-      "rejected_no_aori": 0,
+      "rejected_no_aori": 11,
       "rejected_no_region": 0
     },
     {
-      "query": "\"堅海\" 小浜湾 新子 アオリイカ 2026 12",
+      "query": "\"犬熊\" 小浜湾 アオリイカ 陸っぱり 2026 12",
+      "raw": 8,
+      "relevant": 0,
+      "rejected_no_aori": 8,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"神子\" 常神半島 アオリイカ 釣果 2026 12",
       "raw": 9,
       "relevant": 0,
       "rejected_no_aori": 9,
       "rejected_no_region": 0
     },
     {
-      "query": "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
+      "query": "\"美浜\" 美浜 エギング アオリイカ 2026 12",
       "raw": 10,
       "relevant": 0,
       "rejected_no_aori": 10,
       "rejected_no_region": 0
     },
     {
-      "query": "\"白木\" 敦賀 エギング アオリイカ 2026 12",
+      "query": "\"色ヶ浜\" 敦賀 アオリイカ 釣れた 2026 12",
+      "raw": 8,
+      "relevant": 0,
+      "rejected_no_aori": 8,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"白杉\" 舞鶴 ティップラン アオリイカ 釣果 2026 12",
+      "raw": 9,
+      "relevant": 0,
+      "rejected_no_aori": 9,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"宮津\" 宮津 アオリイカ エギング 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
+      "query": "\"梅浦\" 越前 遊漁船 アオリイカ 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:anglers.jp \"世久見\" 常神半島 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
+      "query": "site:johshuya.co.jp \"菅浜\" 美浜 アオリイカ 深場 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"厨\" 越前 アオリイカ エギング 2026 12",
+      "query": "site:anglers.jp \"音海\" 高浜 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"美浜\" 美浜 アオリイカ ティップラン 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:johshuya.co.jp \"和田\" 高浜 アオリイカ エギング 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"常神\" 常神半島 アオリイカ 深場 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:johshuya.co.jp \"越前\" 越前 アオリイカ アオリイカ 2026",
+      "query": "site:johshuya.co.jp \"厨\" 越前 アオリイカ ティップラン 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,30 +104,50 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"堅海\" 小浜湾 新子 アオリイカ 2026 12",
-      "title": "岸本斉史 (漫画家)の年収は？『ナルト』原作者の収入源や総 ...",
-      "domain": "youtubelib.com"
+      "query": "\"内浦\" 高浜 新子 アオリイカ 2026 12",
+      "title": "2026年12月の適時開示 日付別一覧（4日分・951件） ｜ 株太郎 ...",
+      "domain": "kabutaro777.com"
     },
     {
-      "query": "\"堅海\" 小浜湾 新子 アオリイカ 2026 12",
-      "title": "岸本斉史、現在は原作や監修。年収数億で資産は – NBKomputer",
-      "domain": "nbkomputer.com"
+      "query": "\"内浦\" 高浜 新子 アオリイカ 2026 12",
+      "title": "決算プロ 【 適時開示情報 2026年 バックナンバー 】",
+      "domain": "ke.kabupro.jp"
     },
     {
-      "query": "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
-      "title": "【公式】由布院温泉 杜の湯 ゆふいん泰葉 全国的に珍しい『青 ...",
-      "domain": "yasuha.co.jp"
+      "query": "\"犬熊\" 小浜湾 アオリイカ 陸っぱり 2026 12",
+      "title": "犬図鑑｜150犬種以上の性格・特徴・飼い方ガイド（写真付き ...",
+      "domain": "dog.benesse.ne.jp"
     },
     {
-      "query": "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
-      "title": "日帰り入浴｜由布院の青湯を貸切露天風呂で - ゆふいん泰葉 ...",
-      "domain": "yasuha.co.jp"
+      "query": "\"犬熊\" 小浜湾 アオリイカ 陸っぱり 2026 12",
+      "title": "【2026最新】小型犬人気ランキングTOP20｜飼いやすく可愛い ...",
+      "domain": "aikenonline.jp"
+    },
+    {
+      "query": "\"神子\" 常神半島 アオリイカ 釣果 2026 12",
+      "title": "シャープール1世 - 世界史の窓",
+      "domain": "y-history.net"
+    },
+    {
+      "query": "\"神子\" 常神半島 アオリイカ 釣果 2026 12",
+      "title": "シャープール1世とは？ 意味や使い方 - コトバンク",
+      "domain": "kotobank.jp"
+    },
+    {
+      "query": "\"美浜\" 美浜 エギング アオリイカ 2026 12",
+      "title": "International Fuel Surcharge / Insurance Surcharge ...",
+      "domain": "ana.co.jp"
+    },
+    {
+      "query": "\"美浜\" 美浜 エギング アオリイカ 2026 12",
+      "title": "【2026年最新版】ANAとJALの燃油サーチャージの推移と無料 ...",
+      "domain": "michinoeki-kugami.com"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 19,
+  "raw_results": 65,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -136,13 +156,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
-    "\"堅海\" 小浜湾 新子 アオリイカ 2026 12",
-    "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
-    "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
-    "\"白木\" 敦賀 エギング アオリイカ 2026 12",
-    "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
-    "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
-    "\"厨\" 越前 アオリイカ エギング 2026 12"
+    "\"内浦\" 高浜 新子 アオリイカ 2026 12",
+    "\"犬熊\" 小浜湾 アオリイカ 陸っぱり 2026 12",
+    "\"神子\" 常神半島 アオリイカ 釣果 2026 12",
+    "\"美浜\" 美浜 エギング アオリイカ 2026 12",
+    "\"色ヶ浜\" 敦賀 アオリイカ 釣れた 2026 12",
+    "\"白杉\" 舞鶴 ティップラン アオリイカ 釣果 2026 12",
+    "\"宮津\" 宮津 アオリイカ エギング 2026 12",
+    "\"梅浦\" 越前 遊漁船 アオリイカ 2026 12"
   ]
 }
