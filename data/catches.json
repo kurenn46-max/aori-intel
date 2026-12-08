@@ -1,5 +1,87 @@
 [
   {
+    "id": "session-a55ca7657cd496e5",
+    "date": "2026-12-09",
+    "time": "02:06",
+    "region": "敦賀",
+    "subregion": "敦賀",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "愚痴マロカ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 敦賀",
+    "source_url": "https://www.yamaria.com/catches/1332941",
+    "notes": "もう一匹チェイスしてきたけど、バラした😭 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-b6ee80d639f6a9bb"
+    ]
+  },
+  {
+    "id": "session-1876641c42d3123e",
+    "date": "2026-12-08",
+    "time": "23:12〜23:34",
+    "region": "敦賀",
+    "subregion": "敦賀",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g / 300g〜500g",
+    "max_size_text": "500g〜800g",
+    "angler": "愚痴マロカ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 敦賀",
+    "source_url": "https://www.yamaria.com/catches/1332913",
+    "notes": "久々の一匹🦑 詳細ページ → / 続けて、もう一匹🦑 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-e87ea00941721a01",
+      "yamaria-event-760f47cd5690c8f2"
+    ]
+  },
+  {
+    "id": "session-58bde8b34bdba5da",
+    "date": "2026-12-08",
+    "time": "16:40",
+    "region": "越前",
+    "subregion": "越前",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g以下",
+    "max_size_text": "100g以下",
+    "angler": "エディ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 越前",
+    "source_url": "https://www.yamaria.com/catches/1332870",
+    "notes": "潮止まり手前でコツンとパンチの後にヒット。 それにしてもおチビちゃん多いなぁ🦑 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-dd45b3351264e01f"
+    ]
+  },
+  {
     "id": "session-67feedb1be77f349",
     "date": "2026-12-08",
     "time": "01:46",
@@ -79,6 +161,33 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-dcfe0d7e60fedefc"
+    ]
+  },
+  {
+    "id": "session-8d2cc94917dee577",
+    "date": "2026-12-07",
+    "time": "16:27",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "ケンタ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1332927",
+    "notes": "まだ狙えそう？！ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-5c81eed86f141630"
     ]
   },
   {
@@ -545,6 +654,34 @@
     ]
   },
   {
+    "id": "session-5a35ea83c71bd307",
+    "date": "2026-12-05",
+    "time": "17:00〜17:13",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g / 500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "イカゲルゲ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1332930",
+    "notes": "目的のポイント💕へ ヽ( ﾟ∀ﾟ)ﾉ 風は少しマシ😑 🌊ウネリは🙅 まずは、 足元チェック👣🧐 🤩新鮮な墨跡が💕💕 期待⤴️⤴️⤴️ そんな期待を込めて～ ロイヤルエントリー👑 ( ﾟ∀ﾟ)/~~~~~~~~~~&lt;&gt;&gt; シャクシャク シャクシャク しばらく…………🤔 シャクシャク シャクシャク シャク ヌン💕 じぃ～～～～👴 何か重い～🏋️ (´・ω・`)? マキマキ マキマキ 大黒摩季♥️ 🎵ララ～ラ～ 🎵ララ～ラ～ やっぱ りィ～🎵 藻＋🦑💨💨 で、重たい訳ね😄 そんでもって… 👈ゲッツ👉 &ターン🕺 &リバース🕴️ 👍️👍️💯👍️ ♥️ヨキかなァ～♥️ 🦑🦑🦑🦑🦑🦑🦑🦑🦑🦑 🦑🦑🦑 (*￣∇￣)ノ 海の神様、 アリガトウ🙏🙇 海の恵みに、 感謝です🍴🙏🙇 詳細ページ → / 辺りは、 すっかり 真っ暗け🌃 雰囲気は⤴️⤴️ 潮も少し動き…👍️ さらなる期待を込めて♥️ ロイヤルエントリー👑 ( ﾟ∀ﾟ)/~~~~~~~~~~&lt;&gt;&gt; シャクシャク サビィ～～～～ 底を意識しながら ( ・`ω・´) シャクシャク サビィ～～～～ ₡¤₪ ❓️❓️～ シャクシャク サビィ～ じぃ～～👴 ( ﾟ∀ﾟ)♥️♥️ ズリぃ～～ と、アワセて‼️ じぃ～～～～👴 OK‼️来たよ♥️♥️♥️ じぃ～～～～👴 ヽ( ﾟ∀ﾟ)ﾉ 🦑💨💨💨⤴️⤴️ マキマキ マキマキ 真木よう子♥️♥️ 🦑💨💨💨 ヽ( ﾟ∀ﾟ)ﾉ ブシュ～～～～ 🦑💨💨💨 ライトで確認🔦 慎重に～～～～ ギャフ入れ‼️‼️ ((( ；ﾟДﾟ))) ギャフのカバーに 🦑 張り付いた～‼️ 😱😱😱💦 そのまま 引き上げ(大汗)💦 何とか ((( ；ﾟДﾟ))) 👈ゲッツ👉 ………… 👈ゲッツ👉 🤩ヨカタ～ この後、 雨雲☔️接近の🔔で 強制終了となりました。 (･ω･)ゞ ♥️ヨキかなァ～♥️ 🦑🦑🦑🦑🦑🦑🦑🦑🦑🦑 🦑🦑🦑🦑 ( ￣▽￣) 海の神様、 アリガトウ ゴザイマス🙏🙇 そして、 海の恵みに、 感謝、感謝です🍴🙏🙇 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-bfc9430e14572f26",
+      "yamaria-event-bcc29b00a6e76949"
+    ]
+  },
+  {
     "id": "session-78387ef655758893",
     "date": "2026-12-05",
     "time": "16:44〜18:31",
@@ -573,6 +710,33 @@
       "yamaria-event-8e70770fb92c9395",
       "yamaria-event-f778e87fe2fed1eb",
       "yamaria-event-f9f9c7fb670378cf"
+    ]
+  },
+  {
+    "id": "session-163bfa81de780a2d",
+    "date": "2026-12-05",
+    "time": "16:01",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "磯",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "イカゲルゲ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1332928",
+    "notes": "土曜日後半戦⚔️🙇 夕マズメ🌇は 大きく移動🛸 目的のポイントの 途中で寄り道☕️ 少しだけ♥️ ロイヤルエントリー👑 ( ･ω･)/~~~~~~~~~~&lt;&gt;&gt; シャクシャク ………… シャクシャク シャク ヌン 🦑💨 OK‼️来たよ♥️♥️ マキマキ マキマキ ポール牧🤏 お手頃サイズを 👈ゲッツ👉 &ターン &リバース💯👍️👍️ ハイ 次、行ってみよ～ 🚙💨💨 ♥️ヨキかなァ～♥️ 🦑🦑🦑🦑🦑🦑🦑🦑🦑🦑 🦑🦑 ヽ( ﾟ∀ﾟ)ﾉ 海の神様、 アリガトウ🙏🙇 海の恵みに、 感謝です🍴🙏🙇 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-28461283749a200a"
     ]
   },
   {
@@ -630,6 +794,34 @@
     ]
   },
   {
+    "id": "session-186bc1874537cfca",
+    "date": "2026-12-05",
+    "time": "11:07〜11:35",
+    "region": "宮津",
+    "subregion": "丹後",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "イカゲルゲ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 丹後",
+    "source_url": "https://www.yamaria.com/catches/1332914",
+    "notes": "風裏を求めて 場所移動🛸 目当ての波止は ダレモイナイ👍️ 期待を込めて💕 ロイヤルエントリー👑 ( ﾟ∀ﾟ)/~~~~~~~~~&lt;&gt;&gt; ここも、 ウネリがヒドイので😱 シャクシャク サビィ～～～～ 3投目 シャクシャク サビィ～～～～ シャク ヌン じぃ～～～～👴 OK‼️来たよ♥️♥️ ブシュ～～～～ 🦑💨💨 マキマキ マキマキ 渡瀬マキ (🎵今すぐ～💋ミ～ ウォウォウ🎵) ブシュ～～～～🦑💨 お手頃サイズ💕を 幸先よく 👈ゲッツ👉💯👍️👍️👍️ ♥️ヨキかなァ～♥️ 🦑🦑🦑🦑🦑🦑🦑🦑🦑🦑 ヽ( ﾟ∀ﾟ)ﾉ 海の神様、 アリガトウ🙏🙇 海の恵みに、 感謝です🍴🙏🙇 詳細ページ → / 潮は⤵️ だけど 雰囲気は⤴️ 探りながらの🧐 ロイヤルエントリー👑 ( ･ω･)/~~~~~~~~~~&lt;&gt;&gt; シャクシャク サビィ～～～～ ¤₢₤ (´・ω・`)? シャクシャク ニュ～～～～(軽重) OK‼️来たよ♥️♥️ ブシュ～～～～🦑💨💨 オォ‼️ サイズ⤴️⤴️？ マキマキ マキマキ 田丸 麻紀♥️ ブシュ～～～～ 🦑💨💨 🧐 😱ゲソいち～😱 ここは、 慎重に………… 👈ゲッツ👉&ターン 💯👍️👍️ ♥️ヨキかなァ～♥️ 🦑🦑🦑🦑🦑🦑🦑🦑🦑🦑 🦑 ((( ；ﾟДﾟ))) 海の神様、 アリガトウ🙏🙇 海の恵みに、 感謝です🍴🙏🙇 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-a9d205dea0e5c14a",
+      "yamaria-event-b5fe19a36b850fce"
+    ]
+  },
+  {
     "id": "session-9c296ea3486b1271",
     "date": "2026-12-05",
     "time": "10:05",
@@ -657,16 +849,16 @@
     ]
   },
   {
-    "id": "session-ebc7fb5b1d64544c",
+    "id": "session-2b6df237951466fd",
     "date": "2026-12-05",
-    "time": "09:18〜09:49",
+    "time": "09:18〜10:10",
     "region": "宮津",
     "subregion": "宮津",
     "mode": "shore",
     "method": "エギング",
     "place_type": "磯",
-    "catch_count": 3,
-    "confirmed_events": 3,
+    "catch_count": 4,
+    "confirmed_events": 4,
     "claimed_count": null,
     "count_source": "posted_events",
     "duration_hours": null,
@@ -681,6 +873,7 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-18715bf8fc5bfa14",
+      "yamaria-event-8db1e7e790f21e94",
       "yamaria-event-cfef3a91fc2f95f1",
       "yamaria-event-e4532b5d8e94358b"
     ]
@@ -740,7 +933,7 @@
     ]
   },
   {
-    "id": "session-8f5642f479ed1385",
+    "id": "session-b3874bc589964c8d",
     "date": "2026-12-05",
     "time": "07:30〜09:00",
     "region": "宮津",
@@ -763,9 +956,9 @@
     "notes": "手前でヒットしました🤨 詳細ページ → / いいサイズきました🌞 詳細ページ → / かわいいサイズですね🥱 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-4d90f8e7cfc22a15",
       "yamaria-event-10fd2b5a281d8289",
-      "yamaria-event-2419d391c2015536"
+      "yamaria-event-2419d391c2015536",
+      "yamaria-event-4d90f8e7cfc22a15"
     ]
   },
   {
@@ -1125,7 +1318,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（金）若潮 アオリイカ 波高： 低い。ティップランエギ他 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:49 日の入 16:43 月の出 02:05 月の入 13:31 天気 晴れ 気温 14℃ / 7℃ 気圧 1024.1hPa 風 北北西 2.4m/s 波 北 1.7m/s 水温 17.7℃ 潮 若潮 月齢 24.8 BI 8.5 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 5日前 釣り船",
+    "notes": "（金）若潮 アオリイカ 波高： 低い。ティップランエギ他 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:49 日の入 16:43 月の出 02:05 月の入 13:31 天気 晴れ 気温 14℃ / 7℃ 気圧 1024.1hPa 風 北北西 2.4m/s 波 北 1.7m/s 水温 17.7℃ 潮 若潮 月齢 24.8 BI 8.5 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 6日前 釣り船",
     "verified": true
   },
   {
@@ -1787,7 +1980,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（月）小潮 アオリイカ 波高： 低い。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:46 日の入 16:43 月の出 22:54 月の入 11:43 天気 晴れ 気温 14℃ / 4℃ 気圧 1028.6hPa 風 南南東 2.7m/s 波 北 1.1m/s 水温 18.1℃ 潮 小潮 月齢 20.8 BI 7.7 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 9日前 釣り",
+    "notes": "（月）小潮 アオリイカ 波高： 低い。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:46 日の入 16:43 月の出 22:54 月の入 11:43 天気 晴れ 気温 14℃ / 4℃ 気圧 1028.6hPa 風 南南東 2.7m/s 波 北 1.1m/s 水温 18.1℃ 潮 小潮 月齢 20.8 BI 7.7 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 10日前 釣",
     "verified": true
   },
   {
