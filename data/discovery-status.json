@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-07T23:52:58.341Z",
+  "checked_at": "2026-12-08T11:00:56.613Z",
   "provider": "search_irrelevant",
-  "search_round": 129,
+  "search_round": 130,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -18,95 +18,136 @@
   ],
   "query_stats": [
     {
-      "query": "\"音海\" 高浜 エギング アオリイカ 2026 12",
+      "query": "\"内浦\" 高浜 アオリイカ 釣れた 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"泊\" 小浜湾 アオリイカ 釣れた 2026 12",
+      "query": "\"堅海\" 小浜湾 ティップラン アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"小川漁港\" 常神半島 ティップラン アオリイカ 釣果 2026 12",
+      "query": "\"神子\" 常神半島 アオリイカ エギング 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"日向\" 美浜 遊漁船 アオリイカ 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"敦賀\" 敦賀 新子 アオリイカ 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"小橋\" 舞鶴 アオリイカ 陸っぱり 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"美浜\" 美浜 アオリイカ エギング 2026 12",
+      "query": "\"栗田\" 宮津 アオリイカ 釣果 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"越前\" 越前 エギング アオリイカ 2026 12",
+      "raw": 9,
+      "relevant": 0,
+      "rejected_no_aori": 9,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:anglers.jp \"和田\" 高浜 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"色ヶ浜\" 敦賀 遊漁船 アオリイカ 2026 12",
+      "query": "site:johshuya.co.jp \"常神\" 常神半島 アオリイカ 深場 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"白杉\" 舞鶴 新子 アオリイカ 2026 12",
+      "query": "site:anglers.jp \"日向\" 美浜 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"宮津\" 宮津 アオリイカ 陸っぱり 2026 12",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"梅浦\" 越前 アオリイカ 釣果 2026 12",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"内浦\" 高浜 アオリイカ ティップラン 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:johshuya.co.jp \"世久見\" 常神半島 アオリイカ エギング 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"美浜\" 美浜 アオリイカ 深場 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:johshuya.co.jp \"厨\" 越前 アオリイカ アオリイカ 2026",
+      "query": "site:johshuya.co.jp \"梅浦\" 越前 アオリイカ ティップラン 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     }
   ],
-  "rejected_examples": [],
+  "rejected_examples": [
+    {
+      "query": "\"神子\" 常神半島 アオリイカ エギング 2026 12",
+      "title": "Food Price Outlook | Economic Research Service - USDA ERS",
+      "domain": "ers.usda.gov"
+    },
+    {
+      "query": "\"神子\" 常神半島 アオリイカ エギング 2026 12",
+      "title": "Food Price Trends 2026: Stabilization & Outlook",
+      "domain": "accio.com"
+    },
+    {
+      "query": "\"日向\" 美浜 遊漁船 アオリイカ 2026 12",
+      "title": "生活保護と介護保険料を完全解説｜負担額・免除・介護扶助の ...",
+      "domain": "seikathuhogomanabou.com"
+    },
+    {
+      "query": "\"日向\" 美浜 遊漁船 アオリイカ 2026 12",
+      "title": "介護保険サービスの利用者負担と負担割合証 台東区ホームページ",
+      "domain": "city.taito.lg.jp"
+    },
+    {
+      "query": "\"敦賀\" 敦賀 新子 アオリイカ 2026 12",
+      "title": "プレイリスト｜Silent Sirenの人気曲ランキング【2026】",
+      "domain": "ranking.ragnet.co.jp"
+    },
+    {
+      "query": "\"敦賀\" 敦賀 新子 アオリイカ 2026 12",
+      "title": "SILENT SIREN OFFICIAL SITE / サイサイファミリー",
+      "domain": "silent-siren.com"
+    },
+    {
+      "query": "\"栗田\" 宮津 アオリイカ 釣果 2026 12",
+      "title": "住民税の納付書はいつ届く？届かない理由とケース別の確認 ...",
+      "domain": "media.invoice.ne.jp"
+    },
+    {
+      "query": "\"栗田\" 宮津 アオリイカ 釣果 2026 12",
+      "title": "住民税の納付書が届かない理由｜給与天引き・非課税・普通徴収",
+      "domain": "kaishain-keisan.com"
+    }
+  ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 0,
+  "raw_results": 49,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -115,13 +156,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"音海\" 高浜 エギング アオリイカ 2026 12",
-    "\"泊\" 小浜湾 アオリイカ 釣れた 2026 12",
-    "\"小川漁港\" 常神半島 ティップラン アオリイカ 釣果 2026 12",
-    "\"美浜\" 美浜 アオリイカ エギング 2026 12",
-    "\"色ヶ浜\" 敦賀 遊漁船 アオリイカ 2026 12",
-    "\"白杉\" 舞鶴 新子 アオリイカ 2026 12",
-    "\"宮津\" 宮津 アオリイカ 陸っぱり 2026 12",
-    "\"梅浦\" 越前 アオリイカ 釣果 2026 12"
+    "\"内浦\" 高浜 アオリイカ 釣れた 2026 12",
+    "\"堅海\" 小浜湾 ティップラン アオリイカ 釣果 2026 12",
+    "\"神子\" 常神半島 アオリイカ エギング 2026 12",
+    "\"日向\" 美浜 遊漁船 アオリイカ 2026 12",
+    "\"敦賀\" 敦賀 新子 アオリイカ 2026 12",
+    "\"小橋\" 舞鶴 アオリイカ 陸っぱり 2026 12",
+    "\"栗田\" 宮津 アオリイカ 釣果 2026 12",
+    "\"越前\" 越前 エギング アオリイカ 2026 12"
   ]
 }
