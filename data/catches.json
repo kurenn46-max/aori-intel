@@ -27,7 +27,7 @@
     ]
   },
   {
-    "id": "session-1876641c42d3123e",
+    "id": "session-e5c80fe178449a07",
     "date": "2026-12-08",
     "time": "23:12〜23:34",
     "region": "敦賀",
@@ -50,8 +50,8 @@
     "notes": "久々の一匹🦑 詳細ページ → / 続けて、もう一匹🦑 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-e87ea00941721a01",
-      "yamaria-event-760f47cd5690c8f2"
+      "yamaria-event-760f47cd5690c8f2",
+      "yamaria-event-e87ea00941721a01"
     ]
   },
   {
@@ -382,6 +382,58 @@
     "notes": "集約ページ記載の最多9杯。船中総数・平均ではありません。"
   },
   {
+    "id": "johshuya-cb17e82f14e8e7b0",
+    "date": "2026-12-06",
+    "time": null,
+    "region": "敦賀",
+    "subregion": "敦賀の堤防",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "敦賀の堤防",
+    "catch_count": null,
+    "confirmed_events": null,
+    "claimed_count": null,
+    "count_source": "report_only",
+    "count_basis": "reported",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": null,
+    "max_size_text": null,
+    "angler": "梶田氏 梶田氏、夜の敦賀の堤防からのエギングでアオリイカ３杯ＧＥＴ！ 最大８５０ｇ！ 今年は海水温が高い状態が続ている為、まだ狙えますね！ 終盤戦の敦賀アオリイカゲームに、皆様のぜひ狙いに来てください（＾＾） 釣果情報、有難うございます！ ‘26 12月05日 福井県 新敦賀店 --> 登録日：2026年12月05日 画像をクリックすると、拡大画像が表示されます",
+    "confidence": "現地釣具店・実釣/持込情報",
+    "source": "上州屋 新敦賀店",
+    "source_url": "https://johshuya.co.jp/shop/choka.php?s=151",
+    "notes": "曇り 釣り場 敦賀の堤防 釣り人 梶田氏 梶田氏、夜の敦賀の堤防からのエギングでアオリイカ３杯ＧＥＴ！ 最大８５０ｇ！ 今年は海水温が高い状態が続ている為、まだ狙えますね！ 終盤戦の敦賀アオリイカゲームに、皆様のぜひ狙いに来てください（＾＾） 釣果情報、有難うございます！ ‘26 12月05日 福井県 新敦賀店 --> 登録日：2026年12月05日 画像をクリックすると、拡大画像が表示されます",
+    "verified": true
+  },
+  {
+    "id": "chowari-aec546a8cb16964a",
+    "date": "2026-12-06",
+    "time": null,
+    "region": "小浜湾",
+    "subregion": "甲ヶ崎・小浜沖",
+    "mode": "boat",
+    "method": "ティップラン",
+    "place_type": "沖/船",
+    "catch_count": null,
+    "catch_min": null,
+    "catch_max": null,
+    "confirmed_events": null,
+    "claimed_count": null,
+    "count_source": "report_only",
+    "count_basis": "unknown",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": null,
+    "max_size_text": null,
+    "angler": null,
+    "confidence": "遊漁船公式/予約サイト掲載釣果",
+    "source": "かどや丸 釣果",
+    "source_url": "https://www.chowari.jp/ship/00105/catch/",
+    "notes": "（日）中潮 アオリイカ 波高： 低い。 コメント 昨夜沢山のお客さんご乗船ありがとうございました。比較的に穏やかな海でしたが、かなり厳しい感じで、それに魚に食われました。まだまだ釣れそうですが、海の状況がね。まだ凪ならアオリイカ釣りチャレンジして下さいね。アオリイカ、１人、５、４、３、１、１、１、１、１、１、１、１、０、０、。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:51 日の入 16:43 月の出 04:08 月の入 14:29 天気 雨時",
+    "verified": true
+  },
+  {
     "id": "session-15e2351cf9fd5812",
     "date": "2026-12-05",
     "time": "21:52",
@@ -654,7 +706,7 @@
     ]
   },
   {
-    "id": "session-5a35ea83c71bd307",
+    "id": "session-45dd49f80a96cb10",
     "date": "2026-12-05",
     "time": "17:00〜17:13",
     "region": "舞鶴",
@@ -677,8 +729,8 @@
     "notes": "目的のポイント💕へ ヽ( ﾟ∀ﾟ)ﾉ 風は少しマシ😑 🌊ウネリは🙅 まずは、 足元チェック👣🧐 🤩新鮮な墨跡が💕💕 期待⤴️⤴️⤴️ そんな期待を込めて～ ロイヤルエントリー👑 ( ﾟ∀ﾟ)/~~~~~~~~~~&lt;&gt;&gt; シャクシャク シャクシャク しばらく…………🤔 シャクシャク シャクシャク シャク ヌン💕 じぃ～～～～👴 何か重い～🏋️ (´・ω・`)? マキマキ マキマキ 大黒摩季♥️ 🎵ララ～ラ～ 🎵ララ～ラ～ やっぱ りィ～🎵 藻＋🦑💨💨 で、重たい訳ね😄 そんでもって… 👈ゲッツ👉 &ターン🕺 &リバース🕴️ 👍️👍️💯👍️ ♥️ヨキかなァ～♥️ 🦑🦑🦑🦑🦑🦑🦑🦑🦑🦑 🦑🦑🦑 (*￣∇￣)ノ 海の神様、 アリガトウ🙏🙇 海の恵みに、 感謝です🍴🙏🙇 詳細ページ → / 辺りは、 すっかり 真っ暗け🌃 雰囲気は⤴️⤴️ 潮も少し動き…👍️ さらなる期待を込めて♥️ ロイヤルエントリー👑 ( ﾟ∀ﾟ)/~~~~~~~~~~&lt;&gt;&gt; シャクシャク サビィ～～～～ 底を意識しながら ( ・`ω・´) シャクシャク サビィ～～～～ ₡¤₪ ❓️❓️～ シャクシャク サビィ～ じぃ～～👴 ( ﾟ∀ﾟ)♥️♥️ ズリぃ～～ と、アワセて‼️ じぃ～～～～👴 OK‼️来たよ♥️♥️♥️ じぃ～～～～👴 ヽ( ﾟ∀ﾟ)ﾉ 🦑💨💨💨⤴️⤴️ マキマキ マキマキ 真木よう子♥️♥️ 🦑💨💨💨 ヽ( ﾟ∀ﾟ)ﾉ ブシュ～～～～ 🦑💨💨💨 ライトで確認🔦 慎重に～～～～ ギャフ入れ‼️‼️ ((( ；ﾟДﾟ))) ギャフのカバーに 🦑 張り付いた～‼️ 😱😱😱💦 そのまま 引き上げ(大汗)💦 何とか ((( ；ﾟДﾟ))) 👈ゲッツ👉 ………… 👈ゲッツ👉 🤩ヨカタ～ この後、 雨雲☔️接近の🔔で 強制終了となりました。 (･ω･)ゞ ♥️ヨキかなァ～♥️ 🦑🦑🦑🦑🦑🦑🦑🦑🦑🦑 🦑🦑🦑🦑 ( ￣▽￣) 海の神様、 アリガトウ ゴザイマス🙏🙇 そして、 海の恵みに、 感謝、感謝です🍴🙏🙇 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-bfc9430e14572f26",
-      "yamaria-event-bcc29b00a6e76949"
+      "yamaria-event-bcc29b00a6e76949",
+      "yamaria-event-bfc9430e14572f26"
     ]
   },
   {
@@ -1103,6 +1155,33 @@
     ]
   },
   {
+    "id": "session-f3306b82177f6f58",
+    "date": "2026-12-05",
+    "time": "01:08",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "ムギ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1333038",
+    "notes": "久しぶりに釣り友といつもの場所へ！ 見えイカは居るがエギに興味無し... エギを2.5号に落とし、底を軽く2回シャクリで乗ってくれました！！ ドラグ緩めにしてたのでめっちゃライン出ましたが...700gちょいでした😅 後日インフルエンザになり投稿が遅れた事をお詫びします🙇 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-58eea3206be0df6d"
+    ]
+  },
+  {
     "id": "chowari-8db321e19db977b5",
     "date": "2026-12-05",
     "time": null,
@@ -1127,6 +1206,33 @@
     "source": "SUPER VIKING 釣果",
     "source_url": "https://www.chowari.jp/ship/00107/catch/",
     "notes": "（土）中潮 アオリイカ 竿頭4匹 厳しかったデス。 トップの方アオリイカ４杯、撃沈でした。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「SUPER VIKING」の 予約プランを見る 「SUPER VIKING」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:51 日の入 16:44 月の出 03:07 月の入 13:59 天気 曇りのち一時雨 気温 17℃ / 6℃ 気圧 1021.7hPa 風 南 2.5m/s 波 北 0.7m/s 水温 17.6℃ 潮 中潮 月齢 25.8 BI 7.5 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣",
+    "verified": true
+  },
+  {
+    "id": "chowari-1557895b5ee5b424",
+    "date": "2026-12-05",
+    "time": null,
+    "region": "小浜湾",
+    "subregion": "甲ヶ崎・小浜沖",
+    "mode": "boat",
+    "method": "ティップラン",
+    "place_type": "沖/船",
+    "catch_count": null,
+    "catch_min": null,
+    "catch_max": null,
+    "confirmed_events": null,
+    "claimed_count": null,
+    "count_source": "report_only",
+    "count_basis": "unknown",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": null,
+    "max_size_text": null,
+    "angler": null,
+    "confidence": "遊漁船公式/予約サイト掲載釣果",
+    "source": "かどや丸 釣果",
+    "source_url": "https://www.chowari.jp/ship/00105/catch/",
+    "notes": "（土）中潮 アオリイカ マイカ 風向： 特定出来ず。潮： ゆるい。 波高： 多少あり。おはようございます。昨夜風は吹いて無かったですが、久しぶりの大きなウネリが有り、船酔いの方も。アオリイカは、また魚に食われて、数も伸びず、イカのエサで数回切られていました。４回目で、ハマチ釣られていました。アオリイカ、６、３、２、２、船酔いの方、マイカ、１、今夜は波も無く、釣れそうですね～。知らんけど。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:50 日の入 ",
     "verified": true
   },
   {
@@ -1980,7 +2086,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（月）小潮 アオリイカ 波高： 低い。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:46 日の入 16:43 月の出 22:54 月の入 11:43 天気 晴れ 気温 14℃ / 4℃ 気圧 1028.6hPa 風 南南東 2.7m/s 波 北 1.1m/s 水温 18.1℃ 潮 小潮 月齢 20.8 BI 7.7 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 10日前 釣",
+    "notes": "（月）小潮 アオリイカ 波高： 低い。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:46 日の入 16:43 月の出 22:54 月の入 11:43 天気 晴れ 気温 14℃ / 4℃ 気圧 1028.6hPa 風 南南東 2.7m/s 波 北 1.1m/s 水温 18.1℃ 潮 小潮 月齢 20.8 BI 7.7 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す --> この条件では釣果がありませんでした 他",
     "verified": true
   },
   {
@@ -3064,86 +3170,6 @@
     "source": "つりれぽ 海生丸（若狭大島）",
     "source_url": "https://tsurirepo.com/boats/fukui_kaiseimaru/#d-2026-11-09",
     "notes": "集約ページ記載の最多8杯。船中総数・平均ではありません。"
-  },
-  {
-    "id": "session-3fc4e7e7e01f1ee7",
-    "date": "2026-11-08",
-    "time": "07:43",
-    "region": "宮津",
-    "subregion": "宮津",
-    "mode": "shore",
-    "method": "エギング",
-    "place_type": "防波堤",
-    "catch_count": 1,
-    "confirmed_events": 1,
-    "claimed_count": null,
-    "count_source": "posted_events",
-    "duration_hours": null,
-    "cpue": null,
-    "size_text": "100g〜300g",
-    "max_size_text": "100g〜300g",
-    "angler": "うにうに",
-    "confidence": "写真付き実釣",
-    "source": "エギCOM 宮津",
-    "source_url": "https://www.yamaria.com/catches/1318719",
-    "notes": "う〜〜〜ん 釣れませんでした。 だいぶ寒なりました 相方、坊主更新中 詳細ページ →",
-    "verified": true,
-    "event_ids": [
-      "yamaria-event-d3928e03c42c359e"
-    ]
-  },
-  {
-    "id": "session-278af4156595bd15",
-    "date": "2026-11-08",
-    "time": "05:53〜06:31",
-    "region": "舞鶴",
-    "subregion": "舞鶴",
-    "mode": "shore",
-    "method": "エギング",
-    "place_type": "防波堤",
-    "catch_count": 2,
-    "confirmed_events": 2,
-    "claimed_count": null,
-    "count_source": "posted_events",
-    "duration_hours": null,
-    "cpue": null,
-    "size_text": "300g〜500g / 500g〜800g",
-    "max_size_text": "500g〜800g",
-    "angler": "おもち",
-    "confidence": "写真付き実釣",
-    "source": "エギCOM 舞鶴",
-    "source_url": "https://www.yamaria.com/catches/1318733",
-    "notes": "^_^ 詳細ページ → / ^_^ 詳細ページ →",
-    "verified": true,
-    "event_ids": [
-      "yamaria-event-5591bec2a35d3046",
-      "yamaria-event-f5ba7525773d25ab"
-    ]
-  },
-  {
-    "id": "johshuya-231e23688188b3e6",
-    "date": "2026-11-08",
-    "time": null,
-    "region": "敦賀",
-    "subregion": "敦賀周辺",
-    "mode": "unknown",
-    "method": "不明",
-    "place_type": "敦賀周辺",
-    "catch_count": 3,
-    "confirmed_events": 3,
-    "claimed_count": null,
-    "count_source": "shop_report",
-    "count_basis": "reported",
-    "duration_hours": null,
-    "cpue": null,
-    "size_text": null,
-    "max_size_text": null,
-    "angler": "36位のOP様 敦賀周辺、アオリイカ情報いただきました！ なんと3杯(｀ー´)ノ そろそろアオリ後半戦、出たらでかいのでますよ～ 寒い中釣果情報いただきありがとうございます、又宜しくお願いします！ ここ最近北西風が強く海が荒れる日が増えてきました、まだまだ楽しめますが 寒さ対策や天候など注視して敦賀の釣り楽しんでくださいね。 次の10件を見る",
-    "confidence": "現地釣具店・実釣/持込情報",
-    "source": "上州屋 新敦賀店",
-    "source_url": "https://johshuya.co.jp/shop/choka.php?s=151",
-    "notes": "曇り アオリイカ 0.25 - 0.40 kg 合計 3 匹 釣り場 敦賀周辺 釣り人 36位のOP様 敦賀周辺、アオリイカ情報いただきました！ なんと3杯(｀ー´)ノ そろそろアオリ後半戦、出たらでかいのでますよ～ 寒い中釣果情報いただきありがとうございます、又宜しくお願いします！ ここ最近北西風が強く海が荒れる日が増えてきました、まだまだ楽しめますが 寒さ対策や天候など注視して敦賀の釣り楽しんでくださいね。 次の10件を見る",
-    "verified": true
   },
   {
     "id": "user-20261003-ogawa-evening",
