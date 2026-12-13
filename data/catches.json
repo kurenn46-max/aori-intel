@@ -1,5 +1,32 @@
 [
   {
+    "id": "session-19730d1b33186eca",
+    "date": "2026-12-13",
+    "time": "06:28",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "うにうに",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1334343",
+    "notes": "2バラシ､､､ いたいですわー 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-502d1b313909827c"
+    ]
+  },
+  {
     "id": "session-63b61f0467f4bf23",
     "date": "2026-12-12",
     "time": "17:42",
@@ -81,7 +108,7 @@
     ]
   },
   {
-    "id": "session-6a071cb4cd7bdaa3",
+    "id": "session-9111807f6d12d54f",
     "date": "2026-12-12",
     "time": "13:00〜14:00",
     "region": "宮津",
@@ -104,8 +131,8 @@
     "notes": "多分今年最後のエギングしてきました！一杯目はひったくる明確なアタリでいいサイズ☺️ 詳細ページ → / ２杯目！しゃくり後ドリフトしたら抱いてきました😁キロアップいったかと思いましたが帰って計ったら800ぐらいでした。 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-85166e4be3c05965",
-      "yamaria-event-22b89b07d0f8085b"
+      "yamaria-event-22b89b07d0f8085b",
+      "yamaria-event-85166e4be3c05965"
     ]
   },
   {
@@ -136,7 +163,7 @@
     ]
   },
   {
-    "id": "session-e7b6dff8ae545661",
+    "id": "session-b1ebe9cbc8e01aa7",
     "date": "2026-12-12",
     "time": "06:56〜08:00",
     "region": "宮津",
@@ -159,9 +186,9 @@
     "notes": "なかなか当たりがないので立ち位置を変えて明るくなってきたのでムラムラチェリーに変更してすぐに来ました！ 詳細ページ → / 更に立ち位置を変えて風向きにキャスト！春に感じた当たりと同じ感覚でラインがどんどん出ていきました。上げてみると1キロには届かず久しぶりにいい引きを味わえました！ 詳細ページ → / こちらもいい引きでした！ 詳細ページ →",
     "verified": true,
     "event_ids": [
+      "yamaria-event-e0a93520a9102fab",
       "yamaria-event-e2d4f6d173d793b3",
-      "yamaria-event-f4edb023bca8f6c3",
-      "yamaria-event-e0a93520a9102fab"
+      "yamaria-event-f4edb023bca8f6c3"
     ]
   },
   {
