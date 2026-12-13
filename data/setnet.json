@@ -1,5 +1,55 @@
 [
   {
+    "id": "setnet-wakasa-f1085fabff170a37",
+    "date": "2026-12-14",
+    "region": "小浜湾・若狭町",
+    "fishery": "定置網",
+    "gear": "定置網",
+    "gear_attribution": "confirmed",
+    "aori_present": true,
+    "species": [
+      {
+        "name": "アオリイカ",
+        "signal": "target",
+        "amount": null
+      },
+      {
+        "name": "ウチワハギ",
+        "signal": "other",
+        "amount": null
+      },
+      {
+        "name": "スルメイカ",
+        "signal": "other",
+        "amount": null
+      },
+      {
+        "name": "ジンタ",
+        "signal": "direct_bait",
+        "amount": null
+      },
+      {
+        "name": "サゴシ",
+        "signal": "indirect_predator_signal",
+        "amount": null
+      },
+      {
+        "name": "サワラ",
+        "signal": "indirect_predator_signal",
+        "amount": null
+      },
+      {
+        "name": "スズキ",
+        "signal": "indirect_predator_signal",
+        "amount": null
+      }
+    ],
+    "source": "若狭小浜 おさかな探訪記",
+    "source_url": "https://seiza-design.com/blog/archives/28774",
+    "confidence": "定置網帰属が記事で明示",
+    "notes": "数量は明記分のみ。未公表量は補完しない。"
+  },
+  {
     "id": "setnet-wakasa-d4c48459cbd51e06",
     "date": "2026-12-12",
     "region": "小浜湾・若狭町",
