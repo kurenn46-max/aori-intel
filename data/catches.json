@@ -1,5 +1,59 @@
 [
   {
+    "id": "session-b096bba39dc05a61",
+    "date": "2026-12-14",
+    "time": "10:00",
+    "region": "越前",
+    "subregion": "越前",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "磯",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "海煙",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 越前",
+    "source_url": "https://www.yamaria.com/catches/1334702",
+    "notes": "風の弱い時間に狙って釣りました。 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-f36d1df447cb0056"
+    ]
+  },
+  {
+    "id": "tsurirepo-066601c34417021b",
+    "date": "2026-12-14",
+    "time": null,
+    "region": "小浜湾",
+    "subregion": "若狭大島沖",
+    "mode": "boat",
+    "method": "船釣り・詳細不明",
+    "place_type": "船/沖",
+    "catch_count": 12,
+    "count_basis": "per_angler_max",
+    "count_source": "secondary_boat_listing",
+    "catch_min": null,
+    "catch_max": 12,
+    "confirmed_events": null,
+    "claimed_count": null,
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": null,
+    "max_size_text": null,
+    "angler": null,
+    "confidence": "船釣果の二次集約・元船報告推奨",
+    "verified": false,
+    "source": "つりれぽ 海生丸（若狭大島）",
+    "source_url": "https://tsurirepo.com/boats/fukui_kaiseimaru/#d-2026-12-14",
+    "notes": "集約ページ記載の最多12杯。船中総数・平均ではありません。"
+  },
+  {
     "id": "session-bc7793bae40b3b33",
     "date": "2026-12-13",
     "time": "16:56",
@@ -27,7 +81,7 @@
     ]
   },
   {
-    "id": "session-fe4f47b05d3cab42",
+    "id": "session-601aa912686334ea",
     "date": "2026-12-13",
     "time": "15:16〜16:50",
     "region": "宮津",
@@ -50,9 +104,36 @@
     "notes": "夕方のワンチャンスに期待してエントリー。思っていたよりもベイトの姿が少ない状況。丁寧にフォールさせると抱いてきました。 詳細ページ → / シャローエリアを探っていると、コロッケサイズがチェイス。 詳細ページ → / 日没のタイミング。期待していた払い出しの流れとは異なり、当て潮気味。激しくしゃくった後、テンションかけつつフォールしていくとグィ〜ンと明確なアタリ。 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-bfbfa08edd0c6db9",
       "yamaria-event-25c436e006a5bb9c",
-      "yamaria-event-b0fb8b177dba5434"
+      "yamaria-event-b0fb8b177dba5434",
+      "yamaria-event-bfbfa08edd0c6db9"
+    ]
+  },
+  {
+    "id": "session-1539a5de51d03fad",
+    "date": "2026-12-13",
+    "time": "10:44",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "ssm",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1334714",
+    "notes": "ちっちゃ！でも釣れて良かった。 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-eb82285064bfaba0"
     ]
   },
   {
@@ -107,6 +188,34 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-502d1b313909827c"
+    ]
+  },
+  {
+    "id": "session-b26c5df3ab6d7dab",
+    "date": "2026-12-13",
+    "time": "04:00〜04:21",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": 2,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g / 300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "じゃいあん",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1334690",
+    "notes": "着いて一投目コツっと当たった感じがあり、ボラでも触ったかなと思ったら乗りました！ 詳細ページ → / 2杯目サイズアップ！ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-5c645eedeecdb73b",
+      "yamaria-event-a997667de1f593fa"
     ]
   },
   {
@@ -3779,33 +3888,6 @@
     "event_ids": [
       "yamaria-event-f70c28abaeade7b4"
     ]
-  },
-  {
-    "id": "tsurirepo-3bc8d6968ac681ff",
-    "date": "2026-11-13",
-    "time": null,
-    "region": "小浜湾",
-    "subregion": "若狭大島沖",
-    "mode": "boat",
-    "method": "ティップラン",
-    "place_type": "船/沖",
-    "catch_count": 13,
-    "count_basis": "per_angler_max",
-    "count_source": "secondary_boat_listing",
-    "catch_min": null,
-    "catch_max": 13,
-    "confirmed_events": null,
-    "claimed_count": null,
-    "duration_hours": null,
-    "cpue": null,
-    "size_text": null,
-    "max_size_text": null,
-    "angler": null,
-    "confidence": "船釣果の二次集約・元船報告推奨",
-    "verified": false,
-    "source": "つりれぽ 海生丸（若狭大島）",
-    "source_url": "https://tsurirepo.com/boats/fukui_kaiseimaru/#d-2026-11-13",
-    "notes": "集約ページ記載の最多13杯。船中総数・平均ではありません。"
   },
   {
     "id": "user-20261003-ogawa-evening",
