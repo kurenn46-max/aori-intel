@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-18T19:01:04.586Z",
+  "checked_at": "2026-12-18T22:53:24.703Z",
   "provider": "search_irrelevant",
-  "search_round": 152,
+  "search_round": 153,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -18,84 +18,84 @@
   ],
   "query_stats": [
     {
-      "query": "\"高浜\" 高浜 アオリイカ 釣果 2026 12",
+      "query": "\"音海\" 高浜 エギング アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"宇久\" 小浜湾 エギング アオリイカ 2026 12",
+      "query": "\"小浜\" 小浜湾 アオリイカ 釣れた 2026 12",
+      "raw": 11,
+      "relevant": 0,
+      "rejected_no_aori": 11,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"小川漁港\" 常神半島 ティップラン アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"常神\" 常神半島 アオリイカ 釣れた 2026 12",
+      "query": "\"美浜\" 美浜 アオリイカ エギング 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"菅浜\" 美浜 ティップラン アオリイカ 釣果 2026 12",
+      "query": "\"色ヶ浜\" 敦賀 遊漁船 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"白木\" 敦賀 アオリイカ エギング 2026 12",
+      "query": "\"白杉\" 舞鶴 新子 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"舞鶴\" 舞鶴 遊漁船 アオリイカ 2026 12",
+      "query": "\"宮津\" 宮津 アオリイカ 陸っぱり 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"伊根\" 宮津 新子 アオリイカ 2026 12",
-      "raw": 9,
-      "relevant": 0,
-      "rejected_no_aori": 9,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"厨\" 越前 アオリイカ 陸っぱり 2026 12",
+      "query": "\"梅浦\" 越前 アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"音海\" 高浜 アオリイカ アオリイカ 2026",
+      "query": "site:anglers.jp \"内浦\" 高浜 アオリイカ ティップラン 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"宇久\" 小浜湾 アオリイカ ティップラン 2026",
+      "query": "site:johshuya.co.jp \"小浜\" 小浜湾 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"世久見\" 常神半島 アオリイカ エギング 2026",
+      "query": "site:anglers.jp \"常神\" 常神半島 アオリイカ 深場 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"美浜\" 美浜 アオリイカ 深場 2026",
+      "query": "site:johshuya.co.jp \"日向\" 美浜 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,20 +104,20 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"伊根\" 宮津 新子 アオリイカ 2026 12",
-      "title": "すいとんレシピ《人気1位・殿堂入り》つくれぽ1000越えor上位 ...",
-      "domain": "sumireiro.com"
+      "query": "\"小浜\" 小浜湾 アオリイカ 釣れた 2026 12",
+      "title": "Deep learning-based underwater fish monitoring: A ...",
+      "domain": "sciencedirect.com"
     },
     {
-      "query": "\"伊根\" 宮津 新子 アオリイカ 2026 12",
-      "title": "基本からアレンジまで！思わずつくりたくなる「めんつゆ 人気1 ...",
-      "domain": "cookpad.com"
+      "query": "\"小浜\" 小浜湾 アオリイカ 釣れた 2026 12",
+      "title": "Joint underwater image enhancement and multi-scale fish ...",
+      "domain": "dlnext.acm.org"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 9,
+  "raw_results": 11,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -126,13 +126,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"高浜\" 高浜 アオリイカ 釣果 2026 12",
-    "\"宇久\" 小浜湾 エギング アオリイカ 2026 12",
-    "\"常神\" 常神半島 アオリイカ 釣れた 2026 12",
-    "\"菅浜\" 美浜 ティップラン アオリイカ 釣果 2026 12",
-    "\"白木\" 敦賀 アオリイカ エギング 2026 12",
-    "\"舞鶴\" 舞鶴 遊漁船 アオリイカ 2026 12",
-    "\"伊根\" 宮津 新子 アオリイカ 2026 12",
-    "\"厨\" 越前 アオリイカ 陸っぱり 2026 12"
+    "\"音海\" 高浜 エギング アオリイカ 2026 12",
+    "\"小浜\" 小浜湾 アオリイカ 釣れた 2026 12",
+    "\"小川漁港\" 常神半島 ティップラン アオリイカ 釣果 2026 12",
+    "\"美浜\" 美浜 アオリイカ エギング 2026 12",
+    "\"色ヶ浜\" 敦賀 遊漁船 アオリイカ 2026 12",
+    "\"白杉\" 舞鶴 新子 アオリイカ 2026 12",
+    "\"宮津\" 宮津 アオリイカ 陸っぱり 2026 12",
+    "\"梅浦\" 越前 アオリイカ 釣果 2026 12"
   ]
 }
