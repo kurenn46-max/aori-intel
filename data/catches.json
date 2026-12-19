@@ -1,6 +1,33 @@
 [
   {
-    "id": "session-561f9e74aff521eb",
+    "id": "session-acbad02590b54cf5",
+    "date": "2026-12-19",
+    "time": "05:59",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "うにうに",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1335796",
+    "notes": "朝マヅメにマトを絞って大正解。 でも小さいですわ〜 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-f732ae4b37739ab0"
+    ]
+  },
+  {
+    "id": "session-421fbec7e6ff4bc6",
     "date": "2026-12-19",
     "time": "05:00〜05:30",
     "region": "越前",
@@ -23,9 +50,64 @@
     "notes": "寒い 詳細ページ → / ×2 詳細ページ → / マヅメ☀️ 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-ba1db30eed4995da",
+      "yamaria-event-00585a8475a7bb13",
       "yamaria-event-063b05a9ed222431",
-      "yamaria-event-00585a8475a7bb13"
+      "yamaria-event-ba1db30eed4995da"
+    ]
+  },
+  {
+    "id": "session-6cfb82512100d21e",
+    "date": "2026-12-19",
+    "time": "03:35〜06:33",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "すぎやん",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1335824",
+    "notes": "周り全くアタリなく、皆ボトム攻め⋯ まぁそうなるんですが（笑） 表層攻めたら、いきなりドン！ ８００g 渋い中満足（笑） 詳細ページ → / まだ薄暗い中、周りも釣れてなく、明るくなったら帰ろうかなぁって思ってた所で、ラインが張って！ 600gゲット。 厳しい中で３杯ゲット（一杯は写メ撮る瞬間に猫に強奪されて⋯笑、本当は４杯）、今年最後の釣り納め🎵 年内キロオーバ目指しましたが達成出来ず残念でしたが、釣果は満足でした。 といいつつ、また天気良ければ年末行けたらと狙ってますが💦 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-194f0fbc349f53b4",
+      "yamaria-event-2d18f766fc7b3930"
+    ]
+  },
+  {
+    "id": "session-850ff7b1af1c6f8d",
+    "date": "2026-12-18",
+    "time": "23:08",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "すぎやん",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1335818",
+    "notes": "ボウズ回避♪ 段々釣るの厳しい状況ですw 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-f7fc8a70d39de0fd"
     ]
   },
   {
@@ -4079,33 +4161,6 @@
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
     "notes": "（土）中潮 アオリイカ 波高： 多少あり。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:37 日の入 16:46 月の出 14:13 月の入 02:31 天気 雨時々止む 気温 11℃ / 5℃ 気圧 1021.1hPa 風 西南西 3.9m/s 波 北北西 2.2m/s 水温 19.4℃ 潮 中潮 月齢 11.8 BI 7.3 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す --> この条件では釣果がありま",
     "verified": true
-  },
-  {
-    "id": "session-c814abd9737f7f7f",
-    "date": "2026-11-14",
-    "time": "15:23",
-    "region": "小浜湾",
-    "subregion": "小浜",
-    "mode": "boat",
-    "method": "エギング",
-    "place_type": "ボート・船",
-    "catch_count": 1,
-    "confirmed_events": 1,
-    "claimed_count": null,
-    "count_source": "posted_events",
-    "duration_hours": null,
-    "cpue": null,
-    "size_text": "1kg〜2kg",
-    "max_size_text": "1kg〜2kg",
-    "angler": "akio_star",
-    "confidence": "写真付き実釣",
-    "source": "エギCOM 小浜",
-    "source_url": "https://www.yamaria.com/catches/1332251",
-    "notes": "最後の1杯が通信不具合の影響で上がってなかったので載せておきます。 まだ温かいんでもしかしたらまだ釣れそうですね♪ 詳細ページ →",
-    "verified": true,
-    "event_ids": [
-      "yamaria-event-1a5eb6ebaa1a3710"
-    ]
   },
   {
     "id": "session-141a8a9ef676b5ec",
