@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-20T18:36:29.740Z",
+  "checked_at": "2026-12-20T22:33:41.461Z",
   "provider": "search_irrelevant",
-  "search_round": 162,
+  "search_round": 163,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -18,136 +18,95 @@
   ],
   "query_stats": [
     {
-      "query": "\"内浦\" 高浜 アオリイカ 釣れた 2026 12",
-      "raw": 9,
-      "relevant": 0,
-      "rejected_no_aori": 9,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"宇久\" 小浜湾 ティップラン アオリイカ 釣果 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"神子\" 常神半島 アオリイカ エギング 2026 12",
+      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"美浜\" 美浜 遊漁船 アオリイカ 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"色ヶ浜\" 敦賀 新子 アオリイカ 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"白杉\" 舞鶴 アオリイカ 陸っぱり 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"宮津\" 宮津 アオリイカ 釣果 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"梅浦\" 越前 エギング アオリイカ 2026 12",
-      "raw": 9,
-      "relevant": 0,
-      "rejected_no_aori": 9,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"和田\" 高浜 アオリイカ エギング 2026",
+      "query": "\"小浜\" 小浜湾 アオリイカ エギング 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"常神\" 常神半島 アオリイカ 深場 2026",
+      "query": "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"美浜\" 美浜 アオリイカ アオリイカ 2026",
+      "query": "\"日向\" 美浜 新子 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"白杉\" 舞鶴 アオリイカ ティップラン 2026",
+      "query": "\"敦賀\" 敦賀 アオリイカ 陸っぱり 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"小橋\" 舞鶴 アオリイカ 釣果 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"栗田\" 宮津 エギング アオリイカ 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"越前\" 越前 アオリイカ 釣れた 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:anglers.jp \"高浜\" 高浜 アオリイカ 深場 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:johshuya.co.jp \"小川漁港\" 常神半島 アオリイカ アオリイカ 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:anglers.jp \"日向\" 美浜 アオリイカ ティップラン 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:johshuya.co.jp \"小橋\" 舞鶴 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     }
   ],
-  "rejected_examples": [
-    {
-      "query": "\"内浦\" 高浜 アオリイカ 釣れた 2026 12",
-      "title": "Our Firm | Goldman Sachs",
-      "domain": "goldmansachs.com"
-    },
-    {
-      "query": "\"内浦\" 高浜 アオリイカ 釣れた 2026 12",
-      "title": "Japan | Goldman Sachs",
-      "domain": "goldmansachs.com"
-    },
-    {
-      "query": "\"宇久\" 小浜湾 ティップラン アオリイカ 釣果 2026 12",
-      "title": "みずほ銀行の高市首相の認識批判レポートの整理｜TeamモハP",
-      "domain": "note.com"
-    },
-    {
-      "query": "\"宇久\" 小浜湾 ティップラン アオリイカ 釣果 2026 12",
-      "title": "【みずほ銀行 レポート】高市首相の発言を批判～危うい現状 ...",
-      "domain": "note.com"
-    },
-    {
-      "query": "\"美浜\" 美浜 遊漁船 アオリイカ 2026 12",
-      "title": "Cheap Student Flight Discounts 2026 - Save up to 30% | Trip.com",
-      "domain": "trip.com"
-    },
-    {
-      "query": "\"美浜\" 美浜 遊漁船 アオリイカ 2026 12",
-      "title": "学割航空券で海外旅行へ | キャセイ JP",
-      "domain": "flights.cathaypacific.com"
-    },
-    {
-      "query": "\"色ヶ浜\" 敦賀 新子 アオリイカ 2026 12",
-      "title": "投資信託売れ筋ランキング - みんかぶ投資信託",
-      "domain": "itf.minkabu.jp"
-    },
-    {
-      "query": "\"色ヶ浜\" 敦賀 新子 アオリイカ 2026 12",
-      "title": "これから上がる投資信託銘柄ランキング｜2026年に値上がりし ...",
-      "domain": "knowledge-art.co.jp"
-    }
-  ],
+  "rejected_examples": [],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 68,
+  "raw_results": 0,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -156,13 +115,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"内浦\" 高浜 アオリイカ 釣れた 2026 12",
-    "\"宇久\" 小浜湾 ティップラン アオリイカ 釣果 2026 12",
-    "\"神子\" 常神半島 アオリイカ エギング 2026 12",
-    "\"美浜\" 美浜 遊漁船 アオリイカ 2026 12",
-    "\"色ヶ浜\" 敦賀 新子 アオリイカ 2026 12",
-    "\"白杉\" 舞鶴 アオリイカ 陸っぱり 2026 12",
-    "\"宮津\" 宮津 アオリイカ 釣果 2026 12",
-    "\"梅浦\" 越前 エギング アオリイカ 2026 12"
+    "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 12",
+    "\"小浜\" 小浜湾 アオリイカ エギング 2026 12",
+    "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 12",
+    "\"日向\" 美浜 新子 アオリイカ 2026 12",
+    "\"敦賀\" 敦賀 アオリイカ 陸っぱり 2026 12",
+    "\"小橋\" 舞鶴 アオリイカ 釣果 2026 12",
+    "\"栗田\" 宮津 エギング アオリイカ 2026 12",
+    "\"越前\" 越前 アオリイカ 釣れた 2026 12"
   ]
 }
