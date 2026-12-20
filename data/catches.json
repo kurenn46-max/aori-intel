@@ -1,5 +1,32 @@
 [
   {
+    "id": "session-642c9ccc501de7d2",
+    "date": "2026-12-19",
+    "time": "20:29",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "ヲヂ丸",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1336361",
+    "notes": "やっぱり最高に楽しいですな！ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-37d889f09768ed29"
+    ]
+  },
+  {
     "id": "session-d69fb7589e59633d",
     "date": "2026-12-19",
     "time": "16:55〜17:22",
@@ -56,6 +83,35 @@
       "yamaria-event-1b699efcec553140",
       "yamaria-event-44c4b54f938d1dcf",
       "yamaria-event-50d6d81cd6fe39d3"
+    ]
+  },
+  {
+    "id": "session-291dc1efeb46c0ac",
+    "date": "2026-12-19",
+    "time": "16:10〜16:50",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 3,
+    "confirmed_events": 3,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g / 500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "マーサン",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1336323",
+    "notes": "開始2投目で釣れました、サイズは小さいけど、この時期に釣れるのは嬉しいです！ 詳細ページ → / 続いてゆっくりラインを持っていく気持ちいいアタリにあわせて釣れました。 詳細ページ → / ボトムでHITです！ ファーストランでキロ近いかと思うほどよく引きました 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-4362a2ce987c71e9",
+      "yamaria-event-7409c96f36866f75",
+      "yamaria-event-10d8636e2a88cb88"
     ]
   },
   {
@@ -655,6 +711,33 @@
     "source": "SUPER VIKING 釣果",
     "source_url": "https://www.chowari.jp/ship/00107/catch/",
     "notes": "（水）小潮 アオリイカ マイカ 今日は風無く海上は凪でした。 点灯してしばらくからアオリイカが乗り出し いい感じでしたが、途中からまったくアタリが無くなり、 思い切って場所移動しましたが、 ぜんぜん駄目でした。 トップの方はアオリイカ６杯とマイカ１杯でした。 小浜沖ではヤリイカが釣れ出しました。 これからはヤリイカ狙いでも募集します。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「SUPER VIKING」の 予約プランを見る 「SUPER VIKING」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:59 日の入 16:46 月の出 11:23 月の入 2",
+    "verified": true
+  },
+  {
+    "id": "chowari-f4f4bd6bc97905b7",
+    "date": "2026-12-16",
+    "time": null,
+    "region": "小浜湾",
+    "subregion": "甲ヶ崎・小浜沖",
+    "mode": "boat",
+    "method": "船アオリ",
+    "place_type": "沖/船",
+    "catch_count": 5,
+    "catch_min": null,
+    "catch_max": 5,
+    "confirmed_events": null,
+    "claimed_count": null,
+    "count_source": "boat_report",
+    "count_basis": "boat_total",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": null,
+    "max_size_text": null,
+    "angler": null,
+    "confidence": "遊漁船公式/予約サイト掲載釣果",
+    "source": "かどや丸 釣果",
+    "source_url": "https://www.chowari.jp/ship/00105/catch/",
+    "notes": "（水）小潮 アオリイカ 合計5匹 マイカ 合計1匹 ヤリイカ 合計4匹 夜のアオリイカ釣り、少し波が残っていましたが、風も無く良い感じの海でした。アオリイカは、活性無く、かなり厳しいですね～(^_^;)また凪なら、出船したいね(^o^) 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:58 日の入 16:45 月の出 11:22 月の入 23:16 天気 曇り 気温 14℃ / 4℃ 気圧 1027.4hPa 風 北北西 0.7m/s 波 北 0.9m/s 水温 17.",
     "verified": true
   },
   {
@@ -1637,7 +1720,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（水）大潮 アオリイカ 波高： 多少あり。ティップランエギ他 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:53 日の入 16:43 月の出 07:08 月の入 16:32 天気 曇り 気温 14℃ / 8℃ 気圧 1016.3hPa 風 北北西 3.6m/s 波 北 2.1m/s 水温 17.2℃ 潮 大潮 月齢 0.1 BI 9.6 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 14日前 釣",
+    "notes": "（水）大潮 アオリイカ 波高： 多少あり。ティップランエギ他 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:53 日の入 16:43 月の出 07:08 月の入 16:32 天気 曇り 気温 14℃ / 8℃ 気圧 1016.3hPa 風 北北西 3.6m/s 波 北 2.1m/s 水温 17.2℃ 潮 大潮 月齢 0.1 BI 9.6 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す --> この条件では釣果がありませんでした 他",
     "verified": true
   },
   {
