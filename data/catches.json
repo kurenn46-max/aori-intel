@@ -1,5 +1,32 @@
 [
   {
+    "id": "tsurirepo-cb8e80538aaee2c3",
+    "date": "2026-12-20",
+    "time": null,
+    "region": "小浜湾",
+    "subregion": "若狭大島沖",
+    "mode": "boat",
+    "method": "船釣り・詳細不明",
+    "place_type": "船/沖",
+    "catch_count": 7,
+    "count_basis": "per_angler_max",
+    "count_source": "secondary_boat_listing",
+    "catch_min": null,
+    "catch_max": 7,
+    "confirmed_events": null,
+    "claimed_count": null,
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": null,
+    "max_size_text": null,
+    "angler": null,
+    "confidence": "船釣果の二次集約・元船報告推奨",
+    "verified": false,
+    "source": "つりれぽ 海生丸（若狭大島）",
+    "source_url": "https://tsurirepo.com/boats/fukui_kaiseimaru/#d-2026-12-20",
+    "notes": "集約ページ記載の最多7杯。船中総数・平均ではありません。"
+  },
+  {
     "id": "session-642c9ccc501de7d2",
     "date": "2026-12-19",
     "time": "20:29",
@@ -86,7 +113,7 @@
     ]
   },
   {
-    "id": "session-291dc1efeb46c0ac",
+    "id": "session-1e868e685da81162",
     "date": "2026-12-19",
     "time": "16:10〜16:50",
     "region": "宮津",
@@ -109,9 +136,9 @@
     "notes": "開始2投目で釣れました、サイズは小さいけど、この時期に釣れるのは嬉しいです！ 詳細ページ → / 続いてゆっくりラインを持っていく気持ちいいアタリにあわせて釣れました。 詳細ページ → / ボトムでHITです！ ファーストランでキロ近いかと思うほどよく引きました 詳細ページ →",
     "verified": true,
     "event_ids": [
+      "yamaria-event-10d8636e2a88cb88",
       "yamaria-event-4362a2ce987c71e9",
-      "yamaria-event-7409c96f36866f75",
-      "yamaria-event-10d8636e2a88cb88"
+      "yamaria-event-7409c96f36866f75"
     ]
   },
   {
@@ -388,6 +415,60 @@
       "yamaria-event-613efce0f7aa5631",
       "yamaria-event-d77ceba00768b8de"
     ]
+  },
+  {
+    "id": "chowari-a12fc86cb3d44d61",
+    "date": "2026-12-18",
+    "time": null,
+    "region": "小浜湾",
+    "subregion": "甲ヶ崎・小浜沖",
+    "mode": "boat",
+    "method": "ティップラン",
+    "place_type": "沖/船",
+    "catch_count": null,
+    "catch_min": null,
+    "catch_max": null,
+    "confirmed_events": null,
+    "claimed_count": null,
+    "count_source": "report_only",
+    "count_basis": "unknown",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": null,
+    "max_size_text": null,
+    "angler": null,
+    "confidence": "遊漁船公式/予約サイト掲載釣果",
+    "source": "かどや丸 釣果",
+    "source_url": "https://www.chowari.jp/ship/00105/catch/",
+    "notes": "（金）長潮 アオリイカ 波高： 多少あり。ティップランエギ 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 07:00 日の入 16:45 月の出 12:12 月の入 00:16 天気 曇り 気温 14℃ / 8℃ 気圧 1024.3hPa 風 北西 4.7m/s 波 北西 1.6m/s 水温 17.0℃ 潮 長潮 月齢 9.1 BI 7.5 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 4日前 釣り船",
+    "verified": true
+  },
+  {
+    "id": "chowari-f27888eb656f3e7c",
+    "date": "2026-12-17",
+    "time": null,
+    "region": "小浜湾",
+    "subregion": "甲ヶ崎・小浜沖",
+    "mode": "boat",
+    "method": "ティップラン",
+    "place_type": "沖/船",
+    "catch_count": 5,
+    "catch_min": null,
+    "catch_max": 5,
+    "confirmed_events": null,
+    "claimed_count": null,
+    "count_source": "boat_report",
+    "count_basis": "boat_total",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": null,
+    "max_size_text": null,
+    "angler": null,
+    "confidence": "遊漁船公式/予約サイト掲載釣果",
+    "source": "かどや丸 釣果",
+    "source_url": "https://www.chowari.jp/ship/00105/catch/",
+    "notes": "（木）小潮 アオリイカ 合計5匹 マイカ 合計1匹 ヤリイカ 合計4匹 風向：無風。潮： ゆるい。波高： 低い。おはようございます。昨夜のアオリイカ釣り、少し波が残っていましたが、風も無く良い感じの海でした。アオリイカは、活性無く、かなり厳しいですね～。また凪なら、出船したいね。ティップランエギ他 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:59 日の入 16:45 月の出 11:47 月の入 天気 雨のち曇り 気温 15℃ / 7℃ 気圧 1016.5hPa 風 ",
+    "verified": true
   },
   {
     "id": "session-7a0104b64d22050d",
@@ -871,7 +952,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（月）中潮 アオリイカ ティップランエギ。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:57 日の入 16:44 月の出 10:31 月の入 21:18 天気 雨時々止む 気温 14℃ / 7℃ 気圧 1014.5hPa 風 北 1.4m/s 波 北 0.5m/s 水温 17.2℃ 潮 中潮 月齢 5.1 BI 9.3 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 7日前 釣り船詳細を見る お",
+    "notes": "（月）中潮 アオリイカ ティップランエギ。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:57 日の入 16:44 月の出 10:31 月の入 21:18 天気 雨時々止む 気温 14℃ / 7℃ 気圧 1014.5hPa 風 北 1.4m/s 波 北 0.5m/s 水温 17.2℃ 潮 中潮 月齢 5.1 BI 9.3 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 8日前 釣り船詳細を見る お",
     "verified": true
   },
   {
@@ -1063,7 +1144,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（日）中潮 アオリイカ ティップランエギ他。 波高： 低い。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:56 日の入 16:44 月の出 10:01 月の入 20:19 天気 曇りのち一時雨 気温 14℃ / 5℃ 気圧 1029.1hPa 風 東南東 0.4m/s 波 北 1.0m/s 水温 17.2℃ 潮 中潮 月齢 4.1 BI 10.0 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 ",
+    "notes": "（日）中潮 アオリイカ ティップランエギ他。 波高： 低い。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:56 日の入 16:44 月の出 10:01 月の入 20:19 天気 曇りのち一時雨 気温 14℃ / 5℃ 気圧 1029.1hPa 風 東南東 0.4m/s 波 北 1.0m/s 水温 17.2℃ 潮 中潮 月齢 4.1 BI 10.0 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す --> この条件では釣果がありませ",
     "verified": true
   },
   {
