@@ -1,5 +1,32 @@
 [
   {
+    "id": "session-1ec2eb9c2628cd3e",
+    "date": "2026-12-20",
+    "time": "02:46",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "銀さん",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1336505",
+    "notes": "新しいリールを買って直ぐに釣りに行きたくなり 一人で夜中に釣行に行って、渋々の中1杯だけ連れてくれました😊😊 自作エギで釣れ、エアリティにも入魂出来たので満足です👍👍 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-af38200eedefab04"
+    ]
+  },
+  {
     "id": "tsurirepo-cb8e80538aaee2c3",
     "date": "2026-12-20",
     "time": null,
@@ -51,6 +78,33 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-37d889f09768ed29"
+    ]
+  },
+  {
+    "id": "session-b66ad43b20866a3e",
+    "date": "2026-12-19",
+    "time": "19:30",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "1kg〜2kg",
+    "max_size_text": "1kg〜2kg",
+    "angler": "Nob",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1336506",
+    "notes": "今年最後になんとかキロアップ⤴️ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-47d15b5f0edcea2c"
     ]
   },
   {
