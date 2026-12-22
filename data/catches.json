@@ -1,6 +1,35 @@
 [
   {
-    "id": "session-fae82d93a285649e",
+    "id": "session-00985b132f49cd9b",
+    "date": "2026-12-22",
+    "time": "06:14〜06:32",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 3,
+    "confirmed_events": 3,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g / 300g〜500g",
+    "max_size_text": "500g〜800g",
+    "angler": "ssm",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1336689",
+    "notes": "一杯目。ちょうど光量変化のタイミングで来てくれました。イカちゃんありがとう♪ 詳細ページ → / 二杯目。連続で来たぁ〜！！イカちゃん墨まみれｗｗ 詳細ページ → / 三杯目。500,400,300とサイズがダウンしてるけど嬉しい〜(´∀｀) 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-7b91c948b17e2784",
+      "yamaria-event-61ebf50f51c70582",
+      "yamaria-event-1ca0517fef5673e7"
+    ]
+  },
+  {
+    "id": "session-3bde959f0a912703",
     "date": "2026-12-21",
     "time": "19:28〜21:56",
     "region": "宮津",
@@ -24,8 +53,8 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-385270bc604ff9d8",
-      "yamaria-event-7bebfb4f606156f0",
-      "yamaria-event-7b5d067574e0e534"
+      "yamaria-event-7b5d067574e0e534",
+      "yamaria-event-7bebfb4f606156f0"
     ]
   },
   {
@@ -4548,33 +4577,6 @@
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
     "notes": "（日）大潮 アオリイカ ティップランエギ他 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:38 日の入 16:46 月の出 14:44 月の入 03:38 天気 雨時々止む 気温 7℃ / 3℃ 気圧 1026.3hPa 風 西 3.7m/s 波 北北西 1.9m/s 水温 19.3℃ 潮 大潮 月齢 12.8 BI 8.1 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す --> この条件では釣果がありませんでした 他の条件に変更",
-    "verified": true
-  },
-  {
-    "id": "chowari-be2014742fccdb90",
-    "date": "2026-11-21",
-    "time": null,
-    "region": "小浜湾",
-    "subregion": "甲ヶ崎・小浜沖",
-    "mode": "boat",
-    "method": "ティップラン",
-    "place_type": "沖/船",
-    "catch_count": null,
-    "catch_min": null,
-    "catch_max": null,
-    "confirmed_events": null,
-    "claimed_count": null,
-    "count_source": "report_only",
-    "count_basis": "unknown",
-    "duration_hours": null,
-    "cpue": null,
-    "size_text": null,
-    "max_size_text": null,
-    "angler": null,
-    "confidence": "遊漁船公式/予約サイト掲載釣果",
-    "source": "かどや丸 釣果",
-    "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（土）中潮 アオリイカ 波高： 多少あり。ティップランエギ他。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:37 日の入 16:46 月の出 14:13 月の入 02:31 天気 雨時々止む 気温 11℃ / 5℃ 気圧 1021.1hPa 風 西南西 3.9m/s 波 北北西 2.2m/s 水温 19.4℃ 潮 中潮 月齢 11.8 BI 7.3 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す --> この条件では釣果がありま",
     "verified": true
   },
   {
