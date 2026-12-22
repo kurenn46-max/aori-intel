@@ -1,6 +1,33 @@
 [
   {
-    "id": "session-00985b132f49cd9b",
+    "id": "session-f15aae52c40956d7",
+    "date": "2026-12-22",
+    "time": "17:54",
+    "region": "宮津",
+    "subregion": "丹後",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "ABS樹脂→ウッド",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 丹後",
+    "source_url": "https://www.yamaria.com/catches/1336761",
+    "notes": "何してもダメだったので奥の手の餌木猿でなんとか釣れました 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-fdd206b919e170ab"
+    ]
+  },
+  {
+    "id": "session-b77746151b4e0fdd",
     "date": "2026-12-22",
     "time": "06:14〜06:32",
     "region": "宮津",
@@ -23,9 +50,9 @@
     "notes": "一杯目。ちょうど光量変化のタイミングで来てくれました。イカちゃんありがとう♪ 詳細ページ → / 二杯目。連続で来たぁ〜！！イカちゃん墨まみれｗｗ 詳細ページ → / 三杯目。500,400,300とサイズがダウンしてるけど嬉しい〜(´∀｀) 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-7b91c948b17e2784",
+      "yamaria-event-1ca0517fef5673e7",
       "yamaria-event-61ebf50f51c70582",
-      "yamaria-event-1ca0517fef5673e7"
+      "yamaria-event-7b91c948b17e2784"
     ]
   },
   {
