@@ -1,5 +1,60 @@
 [
   {
+    "id": "session-791e781d5dbfd45d",
+    "date": "2026-12-22",
+    "time": "21:52〜22:50",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 2,
+    "confirmed_events": 2,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "1kg〜2kg / 300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "ろーこー",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1336937",
+    "notes": "夕マズメはノーバイト！！！ 一旦帰宅〜🍚 のち２１時頃〜ニャンの雄叫びにて突撃〜 到着！で、潮ぺた〜🥹 でも無風で凪。やりやすい状況！ 潮がやんわ〜り動きかけたキャスト中 ほわぁ～んと柔らかく抱き抱える当たりで 鬼合わせ！と同時にドラグが高音💨💨💨 よ〜やく僕にも春が❓️🌸 気持ち良かった〜😊 詳細ページ → / ニャンに渡し物があり キャスト後、テンション張りながら 横に１０m移動 ニャンと１０秒お喋り後 テンション張りながら 元の立ち位置へ移動中、ヒット〜！！！ テクトロ大作戦⁉️成功😆 #ニトリルグローブ黒Ｓ #ニャンの雄叫び #トナカイ再び🫎 #もしかしたらシカ🦌 #ニャン敗退 #トナカイ勝利 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-6339d735dff9bf15",
+      "yamaria-event-8e6e47c20470f4e9"
+    ]
+  },
+  {
+    "id": "session-56af13591fe1e867",
+    "date": "2026-12-22",
+    "time": "21:00",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "ワーゲン",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1336855",
+    "notes": "その直後、バラしもあり、 たこちゃんも釣れたりして、まったくイカさん釣れず、最後の１投！ 回収寸前の足元で食べ頃サイズ釣れて終了〜 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-09e1366a958e68f2"
+    ]
+  },
+  {
     "id": "session-f15aae52c40956d7",
     "date": "2026-12-22",
     "time": "17:54",
@@ -24,6 +79,33 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-fdd206b919e170ab"
+    ]
+  },
+  {
+    "id": "session-16295a9e8e9ad40b",
+    "date": "2026-12-22",
+    "time": "17:54",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "ワーゲン",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1336853",
+    "notes": "仕事終わりに出撃。 開始1投目にヒット〜 幸先よく釣れました。 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-db69961be735baf3"
     ]
   },
   {
@@ -607,7 +689,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（金）長潮 アオリイカ 波高： 多少あり。ティップランエギ 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 07:00 日の入 16:45 月の出 12:12 月の入 00:16 天気 曇り 気温 14℃ / 8℃ 気圧 1024.3hPa 風 北西 4.7m/s 波 北西 1.6m/s 水温 17.0℃ 潮 長潮 月齢 9.1 BI 7.5 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 5日前 釣り船",
+    "notes": "（金）長潮 アオリイカ 波高： 多少あり。ティップランエギ 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 07:00 日の入 16:45 月の出 12:12 月の入 00:16 天気 曇り 気温 14℃ / 8℃ 気圧 1024.3hPa 風 北西 4.7m/s 波 北西 1.6m/s 水温 17.0℃ 潮 長潮 月齢 9.1 BI 7.5 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 6日前 釣り船",
     "verified": true
   },
   {
@@ -1119,7 +1201,7 @@
     "confidence": "遊漁船公式/予約サイト掲載釣果",
     "source": "かどや丸 釣果",
     "source_url": "https://www.chowari.jp/ship/00105/catch/",
-    "notes": "（月）中潮 アオリイカ ティップランエギ。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:57 日の入 16:44 月の出 10:31 月の入 21:18 天気 雨時々止む 気温 14℃ / 7℃ 気圧 1014.5hPa 風 北 1.4m/s 波 北 0.5m/s 水温 17.2℃ 潮 中潮 月齢 5.1 BI 9.3 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 9日前 釣り船詳細を見る お",
+    "notes": "（月）中潮 アオリイカ ティップランエギ。 続きを表示 % OFF ポイント還元 残 詳細を見る Amazon Pay決済可 クレジットカード決済可 「かどや丸」の 予約プランを見る 「かどや丸」の 全ての釣果を見る 釣行当日の潮汐 50 0 -10 0:00 6:00 12:00 18:00 24:00 釣行当日の気象 日の出 06:57 日の入 16:44 月の出 10:31 月の入 21:18 天気 雨時々止む 気温 14℃ / 7℃ 気圧 1014.5hPa 風 北 1.4m/s 波 北 0.5m/s 水温 17.2℃ 潮 中潮 月齢 5.1 BI 9.3 潮見表・タイドグラフの詳細を見る 釣行当日の気象情報を表示 釣行当日の気象情報を隠す かどや丸 福井県 小浜市 甲ヶ崎 10日前 釣り船詳細を見る ",
     "verified": true
   },
   {
