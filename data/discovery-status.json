@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-23T10:26:19.894Z",
+  "checked_at": "2026-12-23T17:58:06.264Z",
   "provider": "search_irrelevant",
-  "search_round": 172,
+  "search_round": 173,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -11,91 +11,91 @@
     "舞鶴",
     "宮津",
     "越前",
+    "美浜",
     "高浜",
     "常神半島",
-    "美浜",
     "敦賀"
   ],
   "query_stats": [
     {
-      "query": "\"高浜\" 高浜 アオリイカ エギング 2026 12",
+      "query": "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"宇久\" 小浜湾 遊漁船 アオリイカ 2026 12",
+      "query": "\"小浜\" 小浜湾 新子 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
-      "raw": 1,
+      "query": "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
+      "raw": 0,
       "relevant": 0,
-      "rejected_no_aori": 1,
+      "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
+      "query": "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"白木\" 敦賀 エギング アオリイカ 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
+      "raw": 5,
+      "relevant": 0,
+      "rejected_no_aori": 5,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
       "raw": 10,
       "relevant": 0,
       "rejected_no_aori": 10,
       "rejected_no_region": 0
     },
     {
-      "query": "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-      "raw": 1,
-      "relevant": 0,
-      "rejected_no_aori": 1,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"小橋\" 舞鶴 エギング アオリイカ 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"栗田\" 宮津 アオリイカ 釣れた 2026 12",
-      "raw": 9,
-      "relevant": 0,
-      "rejected_no_aori": 9,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"越前\" 越前 ティップラン アオリイカ 釣果 2026 12",
-      "raw": 8,
-      "relevant": 0,
-      "rejected_no_aori": 8,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"音海\" 高浜 アオリイカ アオリイカ 2026",
+      "query": "\"厨\" 越前 アオリイカ エギング 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"神子\" 常神半島 アオリイカ ティップラン 2026",
+      "query": "site:anglers.jp \"美浜\" 美浜 アオリイカ ティップラン 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"日向\" 美浜 アオリイカ エギング 2026",
+      "query": "site:johshuya.co.jp \"和田\" 高浜 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"色ヶ浜\" 敦賀 アオリイカ 深場 2026",
+      "query": "site:anglers.jp \"常神\" 常神半島 アオリイカ 深場 2026",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:johshuya.co.jp \"敦賀\" 敦賀 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,50 +104,30 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
-      "title": "北伊勢上野信用金庫公式サイト",
-      "domain": "kitaiseueno-shinkin.jp"
+      "query": "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
+      "title": "Microsoft Community",
+      "domain": "answers.microsoft.com"
     },
     {
-      "query": "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
-      "title": "How to get help in Windows - Microsoft Support",
-      "domain": "support.microsoft.com"
+      "query": "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
+      "title": "Microsoft Community",
+      "domain": "answers.microsoft.com"
     },
     {
-      "query": "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
-      "title": "About Get Help | Microsoft Support",
-      "domain": "support.microsoft.com"
+      "query": "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
+      "title": "I would like to be able to see translations with Latin America ...",
+      "domain": "support.google.com"
     },
     {
-      "query": "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-      "title": "100,000 UK Used Car Data set | Kaggle",
-      "domain": "kaggle.com"
-    },
-    {
-      "query": "\"小橋\" 舞鶴 エギング アオリイカ 2026 12",
-      "title": "年収2,000万円を超える給与所得者の年末調整と確定申告",
-      "domain": "sera-tax.jp"
-    },
-    {
-      "query": "\"小橋\" 舞鶴 エギング アオリイカ 2026 12",
-      "title": "No.1900 給与所得者で確定申告が必要な人｜国税庁",
-      "domain": "nta.go.jp"
-    },
-    {
-      "query": "\"栗田\" 宮津 アオリイカ 釣れた 2026 12",
-      "title": "Microsoft Office Locations | About Microsoft",
-      "domain": "microsoft.com"
-    },
-    {
-      "query": "\"栗田\" 宮津 アオリイカ 釣れた 2026 12",
-      "title": "マイクロソフト コーポレーション (米国本社) 会社概要 - News ...",
-      "domain": "news.microsoft.com"
+      "query": "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
+      "title": "Translate written words - Computer - Google Translate Help",
+      "domain": "support.google.com"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 39,
+  "raw_results": 15,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -156,13 +136,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"高浜\" 高浜 アオリイカ エギング 2026 12",
-    "\"宇久\" 小浜湾 遊漁船 アオリイカ 2026 12",
-    "\"常神\" 常神半島 新子 アオリイカ 2026 12",
-    "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
-    "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-    "\"小橋\" 舞鶴 エギング アオリイカ 2026 12",
-    "\"栗田\" 宮津 アオリイカ 釣れた 2026 12",
-    "\"越前\" 越前 ティップラン アオリイカ 釣果 2026 12"
+    "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
+    "\"小浜\" 小浜湾 新子 アオリイカ 2026 12",
+    "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
+    "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
+    "\"白木\" 敦賀 エギング アオリイカ 2026 12",
+    "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
+    "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
+    "\"厨\" 越前 アオリイカ エギング 2026 12"
   ]
 }
