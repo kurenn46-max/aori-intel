@@ -1,5 +1,33 @@
 [
   {
+    "id": "setnet-jf-2026-12-25",
+    "date": "2026-12-25",
+    "region": "小浜湾",
+    "fishery": "小浜市漁協 市場水揚げ",
+    "gear": "定置網",
+    "gear_attribution": "species_explicit",
+    "aori_present": false,
+    "species": [],
+    "source": "小浜市漁業協同組合 水揚げ情報",
+    "source_url": "https://jf-obama.com/catchinfo/",
+    "confidence": "定置対象魚種が本文で明示",
+    "notes": "おはようございます。 今朝は定置その他の水揚げがありました。 延縄・底曳ともに出漁中です。 宇久定置からブリが到着しました。約４００本です。 スズキがダンべ１本分揚がりました。"
+  },
+  {
+    "id": "setnet-wakasa-8b989f2817924a8c",
+    "date": "2026-12-25",
+    "region": "小浜湾・若狭町",
+    "fishery": "定置網",
+    "gear": "定置網",
+    "gear_attribution": "mixed_or_general",
+    "aori_present": false,
+    "species": [],
+    "source": "若狭小浜 おさかな探訪記",
+    "source_url": "https://seiza-design.com/blog/archives/28971",
+    "confidence": "定置と他漁法が混在し魚種帰属不能",
+    "notes": "混合集荷のため定置網指標には算入しない。"
+  },
+  {
     "id": "setnet-jf-2026-12-24",
     "date": "2026-12-24",
     "region": "小浜湾",
@@ -215,7 +243,7 @@
     "source": "小浜市漁業協同組合 水揚げ情報",
     "source_url": "https://jf-obama.com/catchinfo/",
     "confidence": "定置水揚げあり・魚種帰属は限定",
-    "notes": "おはようございます。 今日は定置その他の水揚げがありました。"
+    "notes": "おはようございます。 今日は定置その他の水揚げがありました。 投稿のページ送り 1 2 &hellip; 72 次へ 月別アーカイブ 選択してください 2026年12月 (14) 2026年11月 (16) 2026年10月 (16) 2026年9月 (15) 2026年8月 (16) 2026年7月 (17) 2026年6月 (18) 2026年5月 (14) 2026年4月 (17) 2026年3月 (17) 2026年2月 (14) 2026年1月 (13) 2025年"
   },
   {
     "id": "setnet-wakasa-ec7dd62219ca3117",

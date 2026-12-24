@@ -27,7 +27,7 @@
     ]
   },
   {
-    "id": "session-921a429f91100b7a",
+    "id": "session-2d927c7ca1bc29f0",
     "date": "2026-12-24",
     "time": "18:49〜19:35",
     "region": "敦賀",
@@ -50,8 +50,8 @@
     "notes": "2投目で早くもヒット！ 詳細ページ → / まだ新子がいました 詳細ページ →",
     "verified": true,
     "event_ids": [
-      "yamaria-event-fd1f4cb1977fccea",
-      "yamaria-event-96c5b8fefec83832"
+      "yamaria-event-96c5b8fefec83832",
+      "yamaria-event-fd1f4cb1977fccea"
     ]
   },
   {
@@ -135,6 +135,33 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-56e35cae747b5a31"
+    ]
+  },
+  {
+    "id": "session-6c49518442effcff",
+    "date": "2026-12-24",
+    "time": "16:27",
+    "region": "越前",
+    "subregion": "越前",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g以下",
+    "max_size_text": "100g以下",
+    "angler": "エディ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 越前",
+    "source_url": "https://www.yamaria.com/catches/1337714",
+    "notes": "今年最後もおチビちゃんでしたねぇー🦑 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-9abfbf0238b8f1cc"
     ]
   },
   {
