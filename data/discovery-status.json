@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-24T03:27:52.638Z",
+  "checked_at": "2026-12-24T11:42:04.931Z",
   "provider": "search_irrelevant",
-  "search_round": 175,
+  "search_round": 176,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -11,102 +11,138 @@
     "舞鶴",
     "宮津",
     "越前",
+    "高浜",
     "常神半島",
     "美浜",
-    "高浜",
     "敦賀"
   ],
   "query_stats": [
     {
-      "query": "\"和田\" 高浜 アオリイカ 陸っぱり 2026 12",
+      "query": "\"高浜\" 高浜 アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"堅海\" 小浜湾 アオリイカ 釣果 2026 12",
+      "query": "\"犬熊\" 小浜湾 エギング アオリイカ 2026 12",
+      "raw": 8,
+      "relevant": 0,
+      "rejected_no_aori": 8,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"常神\" 常神半島 アオリイカ 釣れた 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"世久見\" 常神半島 エギング アオリイカ 2026 12",
+      "query": "\"菅浜\" 美浜 ティップラン アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"日向\" 美浜 アオリイカ 釣れた 2026 12",
+      "query": "\"白木\" 敦賀 アオリイカ エギング 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"舞鶴\" 舞鶴 遊漁船 アオリイカ 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"伊根\" 宮津 新子 アオリイカ 2026 12",
+      "raw": 1,
+      "relevant": 0,
+      "rejected_no_aori": 1,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"厨\" 越前 アオリイカ 陸っぱり 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"敦賀\" 敦賀 ティップラン アオリイカ 釣果 2026 12",
+      "query": "site:anglers.jp \"音海\" 高浜 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"小橋\" 舞鶴 アオリイカ エギング 2026 12",
+      "query": "site:johshuya.co.jp \"神子\" 常神半島 アオリイカ ティップラン 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"栗田\" 宮津 遊漁船 アオリイカ 2026 12",
+      "query": "site:anglers.jp \"菅浜\" 美浜 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"越前\" 越前 新子 アオリイカ 2026 12",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"常神\" 常神半島 アオリイカ 深場 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:johshuya.co.jp \"美浜\" 美浜 アオリイカ アオリイカ 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"内浦\" 高浜 アオリイカ ティップラン 2026",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:johshuya.co.jp \"色ヶ浜\" 敦賀 アオリイカ エギング 2026",
+      "query": "site:johshuya.co.jp \"敦賀\" 敦賀 アオリイカ 深場 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     }
   ],
-  "rejected_examples": [],
+  "rejected_examples": [
+    {
+      "query": "\"犬熊\" 小浜湾 エギング アオリイカ 2026 12",
+      "title": "犬図鑑｜150犬種以上の性格・特徴・飼い方ガイド（写真付き ...",
+      "domain": "dog.benesse.ne.jp"
+    },
+    {
+      "query": "\"犬熊\" 小浜湾 エギング アオリイカ 2026 12",
+      "title": "みんなのブリーダー - 優良ブリーダー直販の子犬販売サイト",
+      "domain": "min-breeder.com"
+    },
+    {
+      "query": "\"白木\" 敦賀 アオリイカ エギング 2026 12",
+      "title": "新宿区で安いおすすめの顧問税理士まとめ-東京都【2026年最新】",
+      "domain": "sovagroup.co.jp"
+    },
+    {
+      "query": "\"白木\" 敦賀 アオリイカ エギング 2026 12",
+      "title": "新宿区の税理士・格安顧問税理士・相続相談なら青山税理士法人",
+      "domain": "aoyamatax.jp"
+    },
+    {
+      "query": "\"舞鶴\" 舞鶴 遊漁船 アオリイカ 2026 12",
+      "title": "Issue types | Jira Service Management Cloud - Atlassian",
+      "domain": "ja.confluence.atlassian.com"
+    },
+    {
+      "query": "\"舞鶴\" 舞鶴 遊漁船 アオリイカ 2026 12",
+      "title": "課題タイプの管理 - GitHubドキュメント",
+      "domain": "docs.github.com"
+    },
+    {
+      "query": "\"伊根\" 宮津 新子 アオリイカ 2026 12",
+      "title": "中央環境審議会循環型社会部会太陽光発電設備リサイクル制度 ...",
+      "domain": "env.go.jp"
+    }
+  ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 0,
+  "raw_results": 29,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -115,13 +151,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"和田\" 高浜 アオリイカ 陸っぱり 2026 12",
-    "\"堅海\" 小浜湾 アオリイカ 釣果 2026 12",
-    "\"世久見\" 常神半島 エギング アオリイカ 2026 12",
-    "\"日向\" 美浜 アオリイカ 釣れた 2026 12",
-    "\"敦賀\" 敦賀 ティップラン アオリイカ 釣果 2026 12",
-    "\"小橋\" 舞鶴 アオリイカ エギング 2026 12",
-    "\"栗田\" 宮津 遊漁船 アオリイカ 2026 12",
-    "\"越前\" 越前 新子 アオリイカ 2026 12"
+    "\"高浜\" 高浜 アオリイカ 釣果 2026 12",
+    "\"犬熊\" 小浜湾 エギング アオリイカ 2026 12",
+    "\"常神\" 常神半島 アオリイカ 釣れた 2026 12",
+    "\"菅浜\" 美浜 ティップラン アオリイカ 釣果 2026 12",
+    "\"白木\" 敦賀 アオリイカ エギング 2026 12",
+    "\"舞鶴\" 舞鶴 遊漁船 アオリイカ 2026 12",
+    "\"伊根\" 宮津 新子 アオリイカ 2026 12",
+    "\"厨\" 越前 アオリイカ 陸っぱり 2026 12"
   ]
 }

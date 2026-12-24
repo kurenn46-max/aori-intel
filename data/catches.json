@@ -1,5 +1,113 @@
 [
   {
+    "id": "session-8fe7029ea32f6888",
+    "date": "2026-12-24",
+    "time": "18:00",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "800g〜1kg",
+    "max_size_text": "800g〜1kg",
+    "angler": "カプププ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1337527",
+    "notes": "年内ラスト釣行(仮)……28センチ……キロ超えならずっ！ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-46c24f0c86a7a42e"
+    ]
+  },
+  {
+    "id": "session-87d5ffda694d8165",
+    "date": "2026-12-24",
+    "time": "16:32",
+    "region": "小浜湾",
+    "subregion": "小浜",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "ユズチナ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 小浜",
+    "source_url": "https://www.yamaria.com/catches/1337515",
+    "notes": "クリスマスイブ釣行⭐︎ 若狭湾より嬉しいアオリイカのプレゼント頂きました♪ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-56e35cae747b5a31"
+    ]
+  },
+  {
+    "id": "session-5a96653ece177c7d",
+    "date": "2026-12-24",
+    "time": "16:09",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "1kg〜2kg",
+    "max_size_text": "1kg〜2kg",
+    "angler": "烏賊様倶楽部",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1337507",
+    "notes": "釣れちゃいました😄 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-5bb766df81324235"
+    ]
+  },
+  {
+    "id": "session-81757dfb74249042",
+    "date": "2026-12-24",
+    "time": "10:24",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "1kg〜2kg",
+    "max_size_text": "1kg〜2kg",
+    "angler": "けん",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1337509",
+    "notes": "糸の違和感で合わせたらきました。はじめてののキロアップです。 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-7f17c771fbb5e083"
+    ]
+  },
+  {
     "id": "session-ffe73f8e483b93fb",
     "date": "2026-12-23",
     "time": "21:30",
@@ -51,6 +159,33 @@
     "verified": true,
     "event_ids": [
       "yamaria-event-7c021e881b4e9368"
+    ]
+  },
+  {
+    "id": "session-6a2c341561a94d95",
+    "date": "2026-12-23",
+    "time": "18:00",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "カプププ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1337460",
+    "notes": "小一時間で 25センチ2杯と15センチ1杯……今年ラストのつもりが数釣れたので……悩み中(笑) 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-ecaa4cfc201083e9"
     ]
   },
   {
@@ -1260,6 +1395,33 @@
     "event_ids": [
       "yamaria-event-7e3adf2f2f2f2ac3",
       "yamaria-event-80821523ba7648cc"
+    ]
+  },
+  {
+    "id": "session-8608e9f5e46a2110",
+    "date": "2026-12-16",
+    "time": "17:37",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "y-squid",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1337489",
+    "notes": "CROWの扱い方が難しい 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-abca95e31296925d"
     ]
   },
   {
@@ -3059,6 +3221,33 @@
     ]
   },
   {
+    "id": "session-01405ec60dff1008",
+    "date": "2026-12-05",
+    "time": "19:53",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "y-squid",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1337487",
+    "notes": "なんとか1杯 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-4aab127500b58535"
+    ]
+  },
+  {
     "id": "session-4a44c752b8373e9f",
     "date": "2026-12-05",
     "time": "19:20",
@@ -4083,6 +4272,33 @@
     ]
   },
   {
+    "id": "session-982770c4ceb9b5be",
+    "date": "2026-12-02",
+    "time": "19:23",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "y-squid",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1337486",
+    "notes": "イグナイトオレンジ入魂！ 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-47e8b2d7c15b6d8b"
+    ]
+  },
+  {
     "id": "session-2ad76c91a15e9677",
     "date": "2026-12-02",
     "time": "19:21〜21:55",
@@ -5012,33 +5228,6 @@
     "event_ids": [
       "yamaria-event-92f90a408b6bb3fd",
       "yamaria-event-f92d920154f37fbb"
-    ]
-  },
-  {
-    "id": "session-141a8a9ef676b5ec",
-    "date": "2026-11-13",
-    "time": "07:39",
-    "region": "敦賀",
-    "subregion": "敦賀",
-    "mode": "shore",
-    "method": "エギング",
-    "place_type": "防波堤",
-    "catch_count": 1,
-    "confirmed_events": 1,
-    "claimed_count": null,
-    "count_source": "posted_events",
-    "duration_hours": null,
-    "cpue": null,
-    "size_text": "500g〜800g",
-    "max_size_text": "500g〜800g",
-    "angler": "おおー",
-    "confidence": "写真付き実釣",
-    "source": "エギCOM 敦賀",
-    "source_url": "https://www.yamaria.com/catches/1332774",
-    "notes": "だいぶギャフになれました 笑 詳細ページ →",
-    "verified": true,
-    "event_ids": [
-      "yamaria-event-f70c28abaeade7b4"
     ]
   },
   {
