@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-24T23:36:05.892Z",
+  "checked_at": "2026-12-25T06:26:53.981Z",
   "provider": "search_irrelevant",
-  "search_round": 178,
+  "search_round": 179,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -18,84 +18,84 @@
   ],
   "query_stats": [
     {
-      "query": "\"内浦\" 高浜 アオリイカ 釣れた 2026 12",
-      "raw": 0,
+      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 12",
+      "raw": 9,
       "relevant": 0,
-      "rejected_no_aori": 0,
+      "rejected_no_aori": 9,
       "rejected_no_region": 0
     },
     {
-      "query": "\"小浜\" 小浜湾 ティップラン アオリイカ 釣果 2026 12",
-      "raw": 0,
+      "query": "\"泊\" 小浜湾 アオリイカ エギング 2026 12",
+      "raw": 10,
       "relevant": 0,
-      "rejected_no_aori": 0,
+      "rejected_no_aori": 10,
       "rejected_no_region": 0
     },
     {
-      "query": "\"神子\" 常神半島 アオリイカ エギング 2026 12",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"日向\" 美浜 遊漁船 アオリイカ 2026 12",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"敦賀\" 敦賀 新子 アオリイカ 2026 12",
+      "query": "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 12",
       "raw": 8,
       "relevant": 0,
       "rejected_no_aori": 8,
       "rejected_no_region": 0
     },
     {
-      "query": "\"小橋\" 舞鶴 アオリイカ 陸っぱり 2026 12",
+      "query": "\"菅浜\" 美浜 新子 アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"栗田\" 宮津 アオリイカ 釣果 2026 12",
+      "query": "\"白木\" 敦賀 アオリイカ 陸っぱり 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"舞鶴\" 舞鶴 アオリイカ 釣果 2026 12",
+      "raw": 10,
+      "relevant": 0,
+      "rejected_no_aori": 10,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"伊根\" 宮津 エギング アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"越前\" 越前 エギング アオリイカ 2026 12",
+      "query": "\"厨\" 越前 アオリイカ 釣れた 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"和田\" 高浜 アオリイカ エギング 2026",
+      "query": "site:anglers.jp \"高浜\" 高浜 アオリイカ 深場 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"常神\" 常神半島 アオリイカ 深場 2026",
+      "query": "site:johshuya.co.jp \"小川漁港\" 常神半島 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"日向\" 美浜 アオリイカ アオリイカ 2026",
+      "query": "site:anglers.jp \"菅浜\" 美浜 アオリイカ ティップラン 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"梅浦\" 越前 アオリイカ ティップラン 2026",
+      "query": "site:johshuya.co.jp \"越前\" 越前 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,20 +104,50 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"敦賀\" 敦賀 新子 アオリイカ 2026 12",
-      "title": "旅する港町つるが 敦賀観光公式サイト - 福井県敦賀市 港都 ...",
-      "domain": "tsuruga-kanko.jp"
+      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 12",
+      "title": "『3人部屋プラン』ホテル・旅館・宿（広島駅周辺（広島県 ... - JTB",
+      "domain": "jtb.co.jp"
     },
     {
-      "query": "\"敦賀\" 敦賀 新子 アオリイカ 2026 12",
-      "title": "敦賀市ホームページ トップページ",
-      "domain": "city.tsuruga.lg.jp"
+      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 12",
+      "title": "広島のトリプルルームがあるホテル6選！ベッド3台・広島駅近く ...",
+      "domain": "ameblo.jp"
+    },
+    {
+      "query": "\"泊\" 小浜湾 アオリイカ エギング 2026 12",
+      "title": "医療費控除について - 厚木市",
+      "domain": "city.atsugi.kanagawa.jp"
+    },
+    {
+      "query": "\"泊\" 小浜湾 アオリイカ エギング 2026 12",
+      "title": "亡くなった人の医療費は医療費控除が使える？ | やさしい相続 ...",
+      "domain": "koyano-cpa.gr.jp"
+    },
+    {
+      "query": "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 12",
+      "title": "アツモリソウ（敦盛草）の見分け方と特徴｜クマガイソウとの ...",
+      "domain": "miwake-zukan.com"
+    },
+    {
+      "query": "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 12",
+      "title": "第2回 「熊谷と敦盛」 | gihyo.jp",
+      "domain": "gihyo.jp"
+    },
+    {
+      "query": "\"白木\" 敦賀 アオリイカ 陸っぱり 2026 12",
+      "title": "増量オプション／増量オプションⅡの加入・解約方法を教えて ...",
+      "domain": "uqwimax.jp"
+    },
+    {
+      "query": "\"白木\" 敦賀 アオリイカ 陸っぱり 2026 12",
+      "title": "オプションサービス確認・変更│格安スマホ/格安SIMはUQ mobile ...",
+      "domain": "uqwimax.jp"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 8,
+  "raw_results": 47,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -126,13 +156,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"内浦\" 高浜 アオリイカ 釣れた 2026 12",
-    "\"小浜\" 小浜湾 ティップラン アオリイカ 釣果 2026 12",
-    "\"神子\" 常神半島 アオリイカ エギング 2026 12",
-    "\"日向\" 美浜 遊漁船 アオリイカ 2026 12",
-    "\"敦賀\" 敦賀 新子 アオリイカ 2026 12",
-    "\"小橋\" 舞鶴 アオリイカ 陸っぱり 2026 12",
-    "\"栗田\" 宮津 アオリイカ 釣果 2026 12",
-    "\"越前\" 越前 エギング アオリイカ 2026 12"
+    "\"和田\" 高浜 ティップラン アオリイカ 釣果 2026 12",
+    "\"泊\" 小浜湾 アオリイカ エギング 2026 12",
+    "\"世久見\" 常神半島 遊漁船 アオリイカ 2026 12",
+    "\"菅浜\" 美浜 新子 アオリイカ 2026 12",
+    "\"白木\" 敦賀 アオリイカ 陸っぱり 2026 12",
+    "\"舞鶴\" 舞鶴 アオリイカ 釣果 2026 12",
+    "\"伊根\" 宮津 エギング アオリイカ 2026 12",
+    "\"厨\" 越前 アオリイカ 釣れた 2026 12"
   ]
 }
