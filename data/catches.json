@@ -1,5 +1,32 @@
 [
   {
+    "id": "session-0dafa0d435121e77",
+    "date": "2026-12-25",
+    "time": "22:50",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "800g〜1kg",
+    "max_size_text": "800g〜1kg",
+    "angler": "おじ釣りピコ太郎",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1337852",
+    "notes": "あたりはシビアやけど ひきは抜群 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-be17aa506cb7a688"
+    ]
+  },
+  {
     "id": "session-c21daab974bf5bc4",
     "date": "2026-12-24",
     "time": "21:35",
@@ -1397,6 +1424,33 @@
       "yamaria-event-2530ea579d381e8c",
       "yamaria-event-613efce0f7aa5631",
       "yamaria-event-d77ceba00768b8de"
+    ]
+  },
+  {
+    "id": "session-0177b9cedf003730",
+    "date": "2026-12-18",
+    "time": "18:00",
+    "region": "舞鶴",
+    "subregion": "舞鶴",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "500g〜800g",
+    "max_size_text": "500g〜800g",
+    "angler": "おじ釣りピコ太郎",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 舞鶴",
+    "source_url": "https://www.yamaria.com/catches/1337851",
+    "notes": "久々にHIT 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-e2ba8347e54b5e16"
     ]
   },
   {
