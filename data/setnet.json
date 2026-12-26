@@ -1,5 +1,19 @@
 [
   {
+    "id": "setnet-wakasa-81d0e93bdfb3fb4b",
+    "date": "2026-12-26",
+    "region": "小浜湾・若狭町",
+    "fishery": "定置網",
+    "gear": "定置網",
+    "gear_attribution": "mixed_or_general",
+    "aori_present": false,
+    "species": [],
+    "source": "若狭小浜 おさかな探訪記",
+    "source_url": "https://seiza-design.com/blog/archives/29004",
+    "confidence": "定置と他漁法が混在し魚種帰属不能",
+    "notes": "混合集荷のため定置網指標には算入しない。"
+  },
+  {
     "id": "setnet-jf-2026-12-25",
     "date": "2026-12-25",
     "region": "小浜湾",
@@ -517,19 +531,5 @@
     "source_url": "https://jf-obama.com/catchinfo/",
     "confidence": "定置対象魚種が本文で明示",
     "notes": "おはようございます。今朝は宇久定置にブリがダンベ２．５本分入りました！！ サワラ、アオリイカ等も揚がっています。 底曳きは本日夕方からカニ曳に出漁予定です。順調にいけば土曜日にセリが行われてお店に並びます。 投稿のページ送り 1 2 &hellip; 71 次へ 月別アーカイブ 選択してください 2026年12月 (7) 2026年11月 (16) 2026年10月 (16) 2026年9月 (15) 2026年8月 (16) 2026年7月 (17) 2026年6月 (18"
-  },
-  {
-    "id": "setnet-wakasa-ce4af003be4ca574",
-    "date": "2026-11-25",
-    "region": "小浜湾・若狭町",
-    "fishery": "定置網",
-    "gear": "定置網",
-    "gear_attribution": "mixed_or_general",
-    "aori_present": false,
-    "species": [],
-    "source": "若狭小浜 おさかな探訪記",
-    "source_url": "https://seiza-design.com/blog/archives/28351",
-    "confidence": "定置と他漁法が混在し魚種帰属不能",
-    "notes": "混合集荷のため定置網指標には算入しない。"
   }
 ]

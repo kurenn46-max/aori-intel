@@ -54,6 +54,33 @@
     ]
   },
   {
+    "id": "session-ee24c707380ca7b9",
+    "date": "2026-12-24",
+    "time": "19:17",
+    "region": "宮津",
+    "subregion": "丹後",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "300g〜500g",
+    "max_size_text": "300g〜500g",
+    "angler": "タイキ",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 丹後",
+    "source_url": "https://www.yamaria.com/catches/1337899",
+    "notes": "300g。潮が動いてなかった。 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-38d0e5daf5c14858"
+    ]
+  },
+  {
     "id": "session-2d927c7ca1bc29f0",
     "date": "2026-12-24",
     "time": "18:49〜19:35",
