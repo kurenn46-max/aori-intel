@@ -1,5 +1,32 @@
 [
   {
+    "id": "session-f42a96c718a77a26",
+    "date": "2026-12-27",
+    "time": "17:58",
+    "region": "宮津",
+    "subregion": "宮津",
+    "mode": "shore",
+    "method": "エギング",
+    "place_type": "防波堤",
+    "catch_count": 1,
+    "confirmed_events": 1,
+    "claimed_count": null,
+    "count_source": "posted_events",
+    "duration_hours": null,
+    "cpue": null,
+    "size_text": "100g〜300g",
+    "max_size_text": "100g〜300g",
+    "angler": "ワーゲン",
+    "confidence": "写真付き実釣",
+    "source": "エギCOM 宮津",
+    "source_url": "https://www.yamaria.com/catches/1338118",
+    "notes": "ヤリイカ狙いに出撃。 食べ頃サイズのアオリイカ釣れました。 詳細ページ →",
+    "verified": true,
+    "event_ids": [
+      "yamaria-event-478f60435d85a007"
+    ]
+  },
+  {
     "id": "session-0dafa0d435121e77",
     "date": "2026-12-25",
     "time": "22:50",
