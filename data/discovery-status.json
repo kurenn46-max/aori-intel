@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-28T02:56:40.449Z",
+  "checked_at": "2026-12-28T11:52:38.177Z",
   "provider": "search_irrelevant",
-  "search_round": 191,
+  "search_round": 192,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -11,91 +11,91 @@
     "舞鶴",
     "宮津",
     "越前",
+    "高浜",
     "常神半島",
     "美浜",
-    "高浜",
     "越前"
   ],
   "query_stats": [
     {
-      "query": "\"和田\" 高浜 アオリイカ 陸っぱり 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"犬熊\" 小浜湾 アオリイカ 釣果 2026 12",
-      "raw": 8,
-      "relevant": 0,
-      "rejected_no_aori": 8,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"世久見\" 常神半島 エギング アオリイカ 2026 12",
+      "query": "\"高浜\" 高浜 アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"菅浜\" 美浜 アオリイカ 釣れた 2026 12",
+      "query": "\"宇久\" 小浜湾 エギング アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"白木\" 敦賀 ティップラン アオリイカ 釣果 2026 12",
+      "query": "\"常神\" 常神半島 アオリイカ 釣れた 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"舞鶴\" 舞鶴 アオリイカ エギング 2026 12",
+      "query": "\"美浜\" 美浜 ティップラン アオリイカ 釣果 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"色ヶ浜\" 敦賀 アオリイカ エギング 2026 12",
       "raw": 11,
       "relevant": 0,
       "rejected_no_aori": 11,
       "rejected_no_region": 0
     },
     {
-      "query": "\"伊根\" 宮津 遊漁船 アオリイカ 2026 12",
+      "query": "\"白杉\" 舞鶴 遊漁船 アオリイカ 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"宮津\" 宮津 新子 アオリイカ 2026 12",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"梅浦\" 越前 アオリイカ 陸っぱり 2026 12",
       "raw": 10,
       "relevant": 0,
       "rejected_no_aori": 10,
       "rejected_no_region": 0
     },
     {
-      "query": "\"厨\" 越前 新子 アオリイカ 2026 12",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"常神\" 常神半島 アオリイカ 深場 2026",
+      "query": "site:anglers.jp \"音海\" 高浜 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"日向\" 美浜 アオリイカ アオリイカ 2026",
+      "query": "site:johshuya.co.jp \"神子\" 常神半島 アオリイカ ティップラン 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"内浦\" 高浜 アオリイカ ティップラン 2026",
+      "query": "site:anglers.jp \"美浜\" 美浜 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"越前\" 越前 アオリイカ エギング 2026",
+      "query": "site:johshuya.co.jp \"厨\" 越前 アオリイカ 深場 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,50 +104,30 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"和田\" 高浜 アオリイカ 陸っぱり 2026 12",
-      "title": "Google Translate",
-      "domain": "translate.google.com"
+      "query": "\"色ヶ浜\" 敦賀 アオリイカ エギング 2026 12",
+      "title": "Apple confirms its AI features reach China in December ...",
+      "domain": "thenextweb.com"
     },
     {
-      "query": "\"和田\" 高浜 アオリイカ 陸っぱり 2026 12",
-      "title": "Translate from English to Spanish with DeepL",
-      "domain": "deepl.com"
+      "query": "\"色ヶ浜\" 敦賀 アオリイカ エギング 2026 12",
+      "title": "Apple Intelligence with Alibaba comes to China in December",
+      "domain": "computerworld.com"
     },
     {
-      "query": "\"犬熊\" 小浜湾 アオリイカ 釣果 2026 12",
-      "title": "犬図鑑｜150犬種以上の性格・特徴・飼い方ガイド（写真付き ...",
-      "domain": "dog.benesse.ne.jp"
+      "query": "\"梅浦\" 越前 アオリイカ 陸っぱり 2026 12",
+      "title": "redactedの意味・使い方・読み方 | Weblio英和辞書",
+      "domain": "ejje.weblio.jp"
     },
     {
-      "query": "\"犬熊\" 小浜湾 アオリイカ 釣果 2026 12",
-      "title": "みんなのブリーダー - 優良ブリーダー直販の子犬販売サイト",
-      "domain": "min-breeder.com"
-    },
-    {
-      "query": "\"舞鶴\" 舞鶴 アオリイカ エギング 2026 12",
-      "title": "日本産業規格（JIS）を制定・改正しました（2026年12月分）",
-      "domain": "meti.go.jp"
-    },
-    {
-      "query": "\"舞鶴\" 舞鶴 アオリイカ エギング 2026 12",
-      "title": "日本産業規格（JIS）を制定・改正しました（2026年11月分）",
-      "domain": "meti.go.jp"
-    },
-    {
-      "query": "\"伊根\" 宮津 遊漁船 アオリイカ 2026 12",
-      "title": "Press Releases | Takeda Pharmaceuticals",
-      "domain": "takeda.com"
-    },
-    {
-      "query": "\"伊根\" 宮津 遊漁船 アオリイカ 2026 12",
-      "title": "US News Releases | Takeda U.S.",
-      "domain": "takeda.com"
+      "query": "\"梅浦\" 越前 アオリイカ 陸っぱり 2026 12",
+      "title": "[REDACTED] on Steam",
+      "domain": "store.steampowered.com"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 49,
+  "raw_results": 21,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -156,13 +136,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"和田\" 高浜 アオリイカ 陸っぱり 2026 12",
-    "\"犬熊\" 小浜湾 アオリイカ 釣果 2026 12",
-    "\"世久見\" 常神半島 エギング アオリイカ 2026 12",
-    "\"菅浜\" 美浜 アオリイカ 釣れた 2026 12",
-    "\"白木\" 敦賀 ティップラン アオリイカ 釣果 2026 12",
-    "\"舞鶴\" 舞鶴 アオリイカ エギング 2026 12",
-    "\"伊根\" 宮津 遊漁船 アオリイカ 2026 12",
-    "\"厨\" 越前 新子 アオリイカ 2026 12"
+    "\"高浜\" 高浜 アオリイカ 釣果 2026 12",
+    "\"宇久\" 小浜湾 エギング アオリイカ 2026 12",
+    "\"常神\" 常神半島 アオリイカ 釣れた 2026 12",
+    "\"美浜\" 美浜 ティップラン アオリイカ 釣果 2026 12",
+    "\"色ヶ浜\" 敦賀 アオリイカ エギング 2026 12",
+    "\"白杉\" 舞鶴 遊漁船 アオリイカ 2026 12",
+    "\"宮津\" 宮津 新子 アオリイカ 2026 12",
+    "\"梅浦\" 越前 アオリイカ 陸っぱり 2026 12"
   ]
 }
