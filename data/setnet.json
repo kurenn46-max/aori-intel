@@ -1,5 +1,33 @@
 [
   {
+    "id": "setnet-jf-2026-12-29",
+    "date": "2026-12-29",
+    "region": "小浜湾",
+    "fishery": "小浜市漁協 市場水揚げ",
+    "gear": "定置網",
+    "gear_attribution": "mixed_or_general",
+    "aori_present": false,
+    "species": [],
+    "source": "小浜市漁業協同組合 水揚げ情報",
+    "source_url": "https://jf-obama.com/catchinfo/",
+    "confidence": "定置水揚げあり・魚種帰属は限定",
+    "notes": "おはようございます。今朝は定置その他の水揚げがありました。 本日で定置網の年内操業は終了です。 みなさま今年一年大変お世話になりました。来年もよろしくお願いいたします。"
+  },
+  {
+    "id": "setnet-wakasa-8d4a7e516491f71b",
+    "date": "2026-12-29",
+    "region": "小浜湾・若狭町",
+    "fishery": "定置網",
+    "gear": "定置網",
+    "gear_attribution": "mixed_or_general",
+    "aori_present": false,
+    "species": [],
+    "source": "若狭小浜 おさかな探訪記",
+    "source_url": "https://seiza-design.com/blog/archives/29097",
+    "confidence": "定置と他漁法が混在し魚種帰属不能",
+    "notes": "混合集荷のため定置網指標には算入しない。"
+  },
+  {
     "id": "setnet-wakasa-fdb257b224703f92",
     "date": "2026-12-28",
     "region": "小浜湾・若狭町",
@@ -257,7 +285,7 @@
     "source": "小浜市漁業協同組合 水揚げ情報",
     "source_url": "https://jf-obama.com/catchinfo/",
     "confidence": "定置水揚げあり・魚種帰属は限定",
-    "notes": "おはようございます。 今日は底曳・定置その他の水揚げがありました。 カニやブリが並んでいます🐟🦀"
+    "notes": "おはようございます。 今日は底曳・定置その他の水揚げがありました。 カニやブリが並んでいます🐟🦀 投稿のページ送り 1 2 &hellip; 72 次へ 月別アーカイブ 選択してください 2026年12月 (16) 2026年11月 (16) 2026年10月 (16) 2026年9月 (15) 2026年8月 (16) 2026年7月 (17) 2026年6月 (18) 2026年5月 (14) 2026年4月 (17) 2026年3月 (17) 2026年2月 (14"
   },
   {
     "id": "setnet-jf-2026-12-10",
@@ -509,20 +537,6 @@
     "species": [],
     "source": "若狭小浜 おさかな探訪記",
     "source_url": "https://seiza-design.com/blog/archives/28420",
-    "confidence": "定置と他漁法が混在し魚種帰属不能",
-    "notes": "混合集荷のため定置網指標には算入しない。"
-  },
-  {
-    "id": "setnet-wakasa-86eef09f5c5960c2",
-    "date": "2026-11-28",
-    "region": "小浜湾・若狭町",
-    "fishery": "定置網",
-    "gear": "定置網",
-    "gear_attribution": "mixed_or_general",
-    "aori_present": false,
-    "species": [],
-    "source": "若狭小浜 おさかな探訪記",
-    "source_url": "https://seiza-design.com/blog/archives/28355",
     "confidence": "定置と他漁法が混在し魚種帰属不能",
     "notes": "混合集荷のため定置網指標には算入しない。"
   }
