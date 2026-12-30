@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-29T21:20:26.711Z",
+  "checked_at": "2026-12-30T01:57:28.629Z",
   "provider": "search_irrelevant",
-  "search_round": 196,
+  "search_round": 197,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -11,91 +11,91 @@
     "舞鶴",
     "宮津",
     "越前",
+    "美浜",
     "高浜",
     "常神半島",
-    "美浜",
     "敦賀"
   ],
   "query_stats": [
     {
-      "query": "\"高浜\" 高浜 アオリイカ エギング 2026 12",
+      "query": "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
+      "raw": 11,
+      "relevant": 0,
+      "rejected_no_aori": 11,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"宇久\" 小浜湾 新子 アオリイカ 2026 12",
+      "raw": 11,
+      "relevant": 0,
+      "rejected_no_aori": 11,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
+      "raw": 1,
+      "relevant": 0,
+      "rejected_no_aori": 1,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"犬熊\" 小浜湾 遊漁船 アオリイカ 2026 12",
-      "raw": 8,
-      "relevant": 0,
-      "rejected_no_aori": 8,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"常神\" 常神半島 新子 アオリイカ 2026 12",
+      "query": "\"白木\" 敦賀 エギング アオリイカ 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
+      "query": "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-      "raw": 8,
-      "relevant": 0,
-      "rejected_no_aori": 8,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"小橋\" 舞鶴 エギング アオリイカ 2026 12",
+      "query": "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"栗田\" 宮津 アオリイカ 釣れた 2026 12",
+      "query": "\"厨\" 越前 アオリイカ エギング 2026 12",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"越前\" 越前 ティップラン アオリイカ 釣果 2026 12",
-      "raw": 8,
-      "relevant": 0,
-      "rejected_no_aori": 8,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"音海\" 高浜 アオリイカ アオリイカ 2026",
+      "query": "site:anglers.jp \"美浜\" 美浜 アオリイカ ティップラン 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"神子\" 常神半島 アオリイカ ティップラン 2026",
+      "query": "site:johshuya.co.jp \"和田\" 高浜 アオリイカ エギング 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"日向\" 美浜 アオリイカ エギング 2026",
+      "query": "site:anglers.jp \"常神\" 常神半島 アオリイカ 深場 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"色ヶ浜\" 敦賀 アオリイカ 深場 2026",
+      "query": "site:johshuya.co.jp \"敦賀\" 敦賀 アオリイカ アオリイカ 2026",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,40 +104,35 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"犬熊\" 小浜湾 遊漁船 アオリイカ 2026 12",
-      "title": "犬図鑑｜150犬種以上の性格・特徴・飼い方ガイド（写真付き ...",
-      "domain": "dog.benesse.ne.jp"
+      "query": "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
+      "title": "Microsoft Authenticator について | Microsoft Support",
+      "domain": "support.microsoft.com"
     },
     {
-      "query": "\"犬熊\" 小浜湾 遊漁船 アオリイカ 2026 12",
-      "title": "みんなのブリーダー - 優良ブリーダー直販の子犬販売サイト",
-      "domain": "min-breeder.com"
+      "query": "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
+      "title": "Windows の更新プログラムのインストール | Microsoft Support",
+      "domain": "support.microsoft.com"
     },
     {
-      "query": "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-      "title": "Microsoft Community",
-      "domain": "answers.microsoft.com"
+      "query": "\"宇久\" 小浜湾 新子 アオリイカ 2026 12",
+      "title": "IR情報 | Oncolys BioPharma Inc. || オンコリス バイオ ファーマ ...",
+      "domain": "oncolys.com"
     },
     {
-      "query": "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-      "title": "Microsoft Community",
-      "domain": "answers.microsoft.com"
+      "query": "\"宇久\" 小浜湾 新子 アオリイカ 2026 12",
+      "title": "オンコリスバイオファーマ (株)【4588】：株価時系列・信用残時 ...",
+      "domain": "finance.yahoo.co.jp"
     },
     {
-      "query": "\"越前\" 越前 ティップラン アオリイカ 釣果 2026 12",
-      "title": "越前市観光協会公式サイト",
-      "domain": "echizen-tourism.jp"
-    },
-    {
-      "query": "\"越前\" 越前 ティップラン アオリイカ 釣果 2026 12",
-      "title": "福井県越前町の観光情報｜えちぜん観光ナビ｜DMO ECHIZEN",
-      "domain": "town-echizen.jp"
+      "query": "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
+      "title": "小川さんの名字の由来や読み方、全国人数・順位、分布｜名字 ...",
+      "domain": "myoji-yurai.net"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 24,
+  "raw_results": 23,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -146,13 +141,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"高浜\" 高浜 アオリイカ エギング 2026 12",
-    "\"犬熊\" 小浜湾 遊漁船 アオリイカ 2026 12",
-    "\"常神\" 常神半島 新子 アオリイカ 2026 12",
-    "\"日向\" 美浜 アオリイカ 陸っぱり 2026 12",
-    "\"敦賀\" 敦賀 アオリイカ 釣果 2026 12",
-    "\"小橋\" 舞鶴 エギング アオリイカ 2026 12",
-    "\"栗田\" 宮津 アオリイカ 釣れた 2026 12",
-    "\"越前\" 越前 ティップラン アオリイカ 釣果 2026 12"
+    "\"音海\" 高浜 遊漁船 アオリイカ 2026 12",
+    "\"宇久\" 小浜湾 新子 アオリイカ 2026 12",
+    "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2026 12",
+    "\"菅浜\" 美浜 アオリイカ 釣果 2026 12",
+    "\"白木\" 敦賀 エギング アオリイカ 2026 12",
+    "\"舞鶴\" 舞鶴 アオリイカ 釣れた 2026 12",
+    "\"伊根\" 宮津 ティップラン アオリイカ 釣果 2026 12",
+    "\"厨\" 越前 アオリイカ エギング 2026 12"
   ]
 }
