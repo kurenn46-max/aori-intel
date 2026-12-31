@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-31T15:28:00.757Z",
+  "checked_at": "2026-12-31T21:57:32.675Z",
   "provider": "search_irrelevant",
-  "search_round": 202,
+  "search_round": 203,
   "search_regions": [
     "高浜",
     "小浜湾",
@@ -11,91 +11,91 @@
     "舞鶴",
     "宮津",
     "越前",
+    "舞鶴",
     "越前",
     "高浜",
-    "常神半島",
-    "美浜"
+    "常神半島"
   ],
   "query_stats": [
     {
-      "query": "\"内浦\" 高浜 アオリイカ 釣れた 2027 1",
+      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2027 1",
+      "raw": 11,
+      "relevant": 0,
+      "rejected_no_aori": 11,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"小浜\" 小浜湾 アオリイカ エギング 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"宇久\" 小浜湾 ティップラン アオリイカ 釣果 2027 1",
-      "raw": 9,
-      "relevant": 0,
-      "rejected_no_aori": 9,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"神子\" 常神半島 アオリイカ エギング 2027 1",
+      "query": "\"世久見\" 常神半島 遊漁船 アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"日向\" 美浜 遊漁船 アオリイカ 2027 1",
+      "query": "\"菅浜\" 美浜 新子 アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"敦賀\" 敦賀 新子 アオリイカ 2027 1",
+      "query": "\"白木\" 敦賀 アオリイカ 陸っぱり 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"小橋\" 舞鶴 アオリイカ 陸っぱり 2027 1",
+      "query": "\"舞鶴\" 舞鶴 アオリイカ 釣果 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"栗田\" 宮津 アオリイカ 釣果 2027 1",
+      "query": "\"伊根\" 宮津 エギング アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"越前\" 越前 エギング アオリイカ 2027 1",
-      "raw": 9,
-      "relevant": 0,
-      "rejected_no_aori": 9,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"梅浦\" 越前 アオリイカ エギング 2027",
+      "query": "\"厨\" 越前 アオリイカ 釣れた 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"高浜\" 高浜 アオリイカ 深場 2027",
+      "query": "site:anglers.jp \"舞鶴\" 舞鶴 アオリイカ 深場 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"小川漁港\" 常神半島 アオリイカ アオリイカ 2027",
+      "query": "site:johshuya.co.jp \"厨\" 越前 アオリイカ アオリイカ 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"菅浜\" 美浜 アオリイカ ティップラン 2027",
+      "query": "site:anglers.jp \"内浦\" 高浜 アオリイカ ティップラン 2027",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:johshuya.co.jp \"世久見\" 常神半島 アオリイカ エギング 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
@@ -104,30 +104,20 @@
   ],
   "rejected_examples": [
     {
-      "query": "\"宇久\" 小浜湾 ティップラン アオリイカ 釣果 2027 1",
-      "title": "Google Maps",
-      "domain": "maps.google.com"
+      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2027 1",
+      "title": "SEC Filings - AST SpaceMobile",
+      "domain": "investors.ast-science.com"
     },
     {
-      "query": "\"宇久\" 小浜湾 ティップラン アオリイカ 釣果 2027 1",
-      "title": "Ajm Healthcare Limited - Park Royal Estate",
-      "domain": "parkroyal.estate"
-    },
-    {
-      "query": "\"越前\" 越前 エギング アオリイカ 2027 1",
-      "title": "Google Maps",
-      "domain": "maps.google.com"
-    },
-    {
-      "query": "\"越前\" 越前 エギング アオリイカ 2027 1",
-      "title": "Ajm Healthcare Limited - Park Royal Estate",
-      "domain": "parkroyal.estate"
+      "query": "\"和田\" 高浜 ティップラン アオリイカ 釣果 2027 1",
+      "title": "Press Releases - AST SpaceMobile",
+      "domain": "investors.ast-science.com"
     }
   ],
   "search_key_configured": false,
   "queries_planned": 12,
   "queries_ok": 12,
-  "raw_results": 18,
+  "raw_results": 11,
   "relevant_results": 0,
   "unique_results": 0,
   "pages_attempted": 0,
@@ -136,13 +126,13 @@
   "new_catches": 0,
   "errors": [],
   "sample_queries": [
-    "\"内浦\" 高浜 アオリイカ 釣れた 2027 1",
-    "\"宇久\" 小浜湾 ティップラン アオリイカ 釣果 2027 1",
-    "\"神子\" 常神半島 アオリイカ エギング 2027 1",
-    "\"日向\" 美浜 遊漁船 アオリイカ 2027 1",
-    "\"敦賀\" 敦賀 新子 アオリイカ 2027 1",
-    "\"小橋\" 舞鶴 アオリイカ 陸っぱり 2027 1",
-    "\"栗田\" 宮津 アオリイカ 釣果 2027 1",
-    "\"越前\" 越前 エギング アオリイカ 2027 1"
+    "\"和田\" 高浜 ティップラン アオリイカ 釣果 2027 1",
+    "\"小浜\" 小浜湾 アオリイカ エギング 2027 1",
+    "\"世久見\" 常神半島 遊漁船 アオリイカ 2027 1",
+    "\"菅浜\" 美浜 新子 アオリイカ 2027 1",
+    "\"白木\" 敦賀 アオリイカ 陸っぱり 2027 1",
+    "\"舞鶴\" 舞鶴 アオリイカ 釣果 2027 1",
+    "\"伊根\" 宮津 エギング アオリイカ 2027 1",
+    "\"厨\" 越前 アオリイカ 釣れた 2027 1"
   ]
 }
