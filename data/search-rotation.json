@@ -1,102 +1,102 @@
 {
   "version": 1,
-  "round": 206,
-  "last_round": 205,
-  "last_checked_at": "2027-01-01T11:26:33.510Z",
+  "round": 207,
+  "last_round": 206,
+  "last_checked_at": "2027-01-01T20:03:27.661Z",
   "last_queries": [
-    "\"音海\" 高浜 遊漁船 アオリイカ 2027 1",
-    "\"堅海\" 小浜湾 新子 アオリイカ 2027 1",
-    "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2027 1",
-    "\"日向\" 美浜 アオリイカ 釣果 2027 1",
-    "\"敦賀\" 敦賀 エギング アオリイカ 2027 1",
-    "\"小橋\" 舞鶴 アオリイカ 釣れた 2027 1",
-    "\"栗田\" 宮津 ティップラン アオリイカ 釣果 2027 1",
-    "\"越前\" 越前 アオリイカ エギング 2027 1",
-    "site:anglers.jp \"菅浜\" 美浜 アオリイカ ティップラン 2027",
-    "site:johshuya.co.jp \"敦賀\" 敦賀 アオリイカ エギング 2027",
-    "site:anglers.jp \"白杉\" 舞鶴 アオリイカ 深場 2027",
-    "site:johshuya.co.jp \"梅浦\" 越前 アオリイカ アオリイカ 2027"
+    "\"内浦\" 高浜 新子 アオリイカ 2027 1",
+    "\"犬熊\" 小浜湾 アオリイカ 陸っぱり 2027 1",
+    "\"神子\" 常神半島 アオリイカ 釣果 2027 1",
+    "\"菅浜\" 美浜 エギング アオリイカ 2027 1",
+    "\"白木\" 敦賀 アオリイカ 釣れた 2027 1",
+    "\"舞鶴\" 舞鶴 ティップラン アオリイカ 釣果 2027 1",
+    "\"伊根\" 宮津 アオリイカ エギング 2027 1",
+    "\"厨\" 越前 遊漁船 アオリイカ 2027 1",
+    "site:anglers.jp \"世久見\" 常神半島 アオリイカ エギング 2027",
+    "site:johshuya.co.jp \"日向\" 美浜 アオリイカ 深場 2027",
+    "site:anglers.jp \"色ヶ浜\" 敦賀 アオリイカ アオリイカ 2027",
+    "site:johshuya.co.jp \"舞鶴\" 舞鶴 アオリイカ ティップラン 2027"
   ],
   "query_stats": [
     {
-      "query": "\"音海\" 高浜 遊漁船 アオリイカ 2027 1",
+      "query": "\"内浦\" 高浜 新子 アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"堅海\" 小浜湾 新子 アオリイカ 2027 1",
+      "query": "\"犬熊\" 小浜湾 アオリイカ 陸っぱり 2027 1",
+      "raw": 8,
+      "relevant": 0,
+      "rejected_no_aori": 8,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"神子\" 常神半島 アオリイカ 釣果 2027 1",
+      "raw": 9,
+      "relevant": 0,
+      "rejected_no_aori": 9,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "\"菅浜\" 美浜 エギング アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2027 1",
+      "query": "\"白木\" 敦賀 アオリイカ 釣れた 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"日向\" 美浜 アオリイカ 釣果 2027 1",
+      "query": "\"舞鶴\" 舞鶴 ティップラン アオリイカ 釣果 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"敦賀\" 敦賀 エギング アオリイカ 2027 1",
+      "query": "\"伊根\" 宮津 アオリイカ エギング 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"小橋\" 舞鶴 アオリイカ 釣れた 2027 1",
+      "query": "\"厨\" 越前 遊漁船 アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"栗田\" 宮津 ティップラン アオリイカ 釣果 2027 1",
+      "query": "site:anglers.jp \"世久見\" 常神半島 アオリイカ エギング 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"越前\" 越前 アオリイカ エギング 2027 1",
+      "query": "site:johshuya.co.jp \"日向\" 美浜 アオリイカ 深場 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"菅浜\" 美浜 アオリイカ ティップラン 2027",
+      "query": "site:anglers.jp \"色ヶ浜\" 敦賀 アオリイカ アオリイカ 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"敦賀\" 敦賀 アオリイカ エギング 2027",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:anglers.jp \"白杉\" 舞鶴 アオリイカ 深場 2027",
-      "raw": 0,
-      "relevant": 0,
-      "rejected_no_aori": 0,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "site:johshuya.co.jp \"梅浦\" 越前 アオリイカ アオリイカ 2027",
+      "query": "site:johshuya.co.jp \"舞鶴\" 舞鶴 アオリイカ ティップラン 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
