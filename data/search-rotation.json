@@ -1,102 +1,102 @@
 {
   "version": 1,
-  "round": 205,
-  "last_round": 204,
-  "last_checked_at": "2027-01-01T02:52:44.601Z",
+  "round": 206,
+  "last_round": 205,
+  "last_checked_at": "2027-01-01T11:26:33.510Z",
   "last_queries": [
-    "\"高浜\" 高浜 アオリイカ エギング 2027 1",
-    "\"泊\" 小浜湾 遊漁船 アオリイカ 2027 1",
-    "\"常神\" 常神半島 新子 アオリイカ 2027 1",
-    "\"美浜\" 美浜 アオリイカ 陸っぱり 2027 1",
-    "\"色ヶ浜\" 敦賀 アオリイカ 釣果 2027 1",
-    "\"白杉\" 舞鶴 エギング アオリイカ 2027 1",
-    "\"宮津\" 宮津 アオリイカ 釣れた 2027 1",
-    "\"梅浦\" 越前 ティップラン アオリイカ 釣果 2027 1",
-    "site:anglers.jp \"白木\" 敦賀 アオリイカ アオリイカ 2027",
-    "site:johshuya.co.jp \"小橋\" 舞鶴 アオリイカ ティップラン 2027",
-    "site:anglers.jp \"越前\" 越前 アオリイカ エギング 2027",
-    "site:johshuya.co.jp \"高浜\" 高浜 アオリイカ 深場 2027"
+    "\"音海\" 高浜 遊漁船 アオリイカ 2027 1",
+    "\"堅海\" 小浜湾 新子 アオリイカ 2027 1",
+    "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2027 1",
+    "\"日向\" 美浜 アオリイカ 釣果 2027 1",
+    "\"敦賀\" 敦賀 エギング アオリイカ 2027 1",
+    "\"小橋\" 舞鶴 アオリイカ 釣れた 2027 1",
+    "\"栗田\" 宮津 ティップラン アオリイカ 釣果 2027 1",
+    "\"越前\" 越前 アオリイカ エギング 2027 1",
+    "site:anglers.jp \"菅浜\" 美浜 アオリイカ ティップラン 2027",
+    "site:johshuya.co.jp \"敦賀\" 敦賀 アオリイカ エギング 2027",
+    "site:anglers.jp \"白杉\" 舞鶴 アオリイカ 深場 2027",
+    "site:johshuya.co.jp \"梅浦\" 越前 アオリイカ アオリイカ 2027"
   ],
   "query_stats": [
     {
-      "query": "\"高浜\" 高浜 アオリイカ エギング 2027 1",
+      "query": "\"音海\" 高浜 遊漁船 アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"泊\" 小浜湾 遊漁船 アオリイカ 2027 1",
+      "query": "\"堅海\" 小浜湾 新子 アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"常神\" 常神半島 新子 アオリイカ 2027 1",
-      "raw": 10,
-      "relevant": 0,
-      "rejected_no_aori": 10,
-      "rejected_no_region": 0
-    },
-    {
-      "query": "\"美浜\" 美浜 アオリイカ 陸っぱり 2027 1",
+      "query": "\"小川漁港\" 常神半島 アオリイカ 陸っぱり 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"色ヶ浜\" 敦賀 アオリイカ 釣果 2027 1",
+      "query": "\"日向\" 美浜 アオリイカ 釣果 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"白杉\" 舞鶴 エギング アオリイカ 2027 1",
+      "query": "\"敦賀\" 敦賀 エギング アオリイカ 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"宮津\" 宮津 アオリイカ 釣れた 2027 1",
+      "query": "\"小橋\" 舞鶴 アオリイカ 釣れた 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "\"梅浦\" 越前 ティップラン アオリイカ 釣果 2027 1",
+      "query": "\"栗田\" 宮津 ティップラン アオリイカ 釣果 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"白木\" 敦賀 アオリイカ アオリイカ 2027",
+      "query": "\"越前\" 越前 アオリイカ エギング 2027 1",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"小橋\" 舞鶴 アオリイカ ティップラン 2027",
+      "query": "site:anglers.jp \"菅浜\" 美浜 アオリイカ ティップラン 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:anglers.jp \"越前\" 越前 アオリイカ エギング 2027",
+      "query": "site:johshuya.co.jp \"敦賀\" 敦賀 アオリイカ エギング 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
       "rejected_no_region": 0
     },
     {
-      "query": "site:johshuya.co.jp \"高浜\" 高浜 アオリイカ 深場 2027",
+      "query": "site:anglers.jp \"白杉\" 舞鶴 アオリイカ 深場 2027",
+      "raw": 0,
+      "relevant": 0,
+      "rejected_no_aori": 0,
+      "rejected_no_region": 0
+    },
+    {
+      "query": "site:johshuya.co.jp \"梅浦\" 越前 アオリイカ アオリイカ 2027",
       "raw": 0,
       "relevant": 0,
       "rejected_no_aori": 0,
